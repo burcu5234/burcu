@@ -1,0 +1,20 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Fon çeşitleri, Bölüm 2</title><link rel="stylesheet" href="../../sablonlar/marka.css"><style>body{background:#1B1612}canvas{display:block}</style><body><canvas id="c" width="1080" height="1920"></canvas><script src="ortak.js"></script><script>
+const SURE=36,K='#E3D3B6',B='#6B5545',O='#8A7360',Y='#1B1612',A='#FAF3E9';
+const S=[[0,3.8,['Fonun ne olduğunu','öğrendik.'],'Kaç çeşidi var?'],[3.8,9.4,['Para piyasası fonu:'],'vadesi yakın araçlar'],[9.4,14.4,['Altın fonu:'],'ağırlıkla altın'],[14.4,19.6,['Hisse senedi fonu:'],'şirketlerin hisseleri'],[19.6,25.4,['Katılım fonu:'],'faize dayalı araç yok'],[25.4,31,['Başka çeşitler de var.'],'Her birinin riski farklı.'],[31,36,['Bu dördünü tek tek','anlatacağız.'],'İlki, para piyasası fonu.']];
+// içerik: x, y, yarıçap (daire yarıçapına oran), renk, yazı rengi, satırlar, punto oranı
+const F=[['Para piyasası',[[-.4,-.28,.4,K,Y,['Mevduat'],.12],[.46,-.2,.33,G,Y,['Ters repo'],.105],[.02,.5,.38,B,A,['Bono ve','tahvil'],.11]]],['Altın',[[0,0,.66,G,Y,['Altın'],.22]]],['Hisse senedi',[[-.5,-.3,.3,O,A,['Hisse'],.12],[.12,-.52,.29,K,Y,['Hisse'],.12],[.56,.02,.29,G,Y,['Hisse'],.12],[-.24,.36,.33,K,Y,['Hisse'],.12],[.36,.58,.26,O,A,['Hisse'],.11]]],['Katılım',[[-.42,-.28,.39,G,Y,['Kira','sertifikası'],.105],[.46,-.26,.35,O,A,['Katılma','hesabı'],.105],[.02,.5,.36,K,Y,['Altın'],.14]]]];
+const Z=[[3.8,9.4],[9.4,14.4],[14.4,19.6],[19.6,25.4]],IZ=[[320,890],[760,890],[320,1290],[760,1290]];
+window.ciz=t=>{x.fillStyle=Y;x.fillRect(0,0,1080,1920);
+ // açılış: soru işaretli dört daire (Bölüm 1'in kapanışı)
+ IZ.forEach(([px,py],i)=>{const k=1-ar(t,3.3+i*.08,3.8+i*.08);if(k<=0)return;const n=1+.03*Math.sin(t*2+i);halka(px,py,170*k*n,1,k);nokta(px,py,104*k*n,[G,K,O,G][i]);yaz('?',px,py+36,'600 100px Poppins',Y,k,'center')});
+ F.forEach(([ad,ic],i)=>{const [a,b]=Z[i],g=ar(t,a+.1,a+.9);if(g<=0)return;
+  const m=ar(t,b-.55,b+.15),q=ar(t,25.5,26.5),z=ar(t,31,32),mx=177+i*242;
+  let px=l(l(CX,mx,m),IZ[i][0],q),py=l(l(975,1390,m),IZ[i][1],q),R=l(l(315,84,m),165,q),al=1;
+  if(z>0){if(i)al=1-ar(t,31,31.5);else{px=l(px,CX,z);py=l(py,1050,z);R=l(R,330,z)}}
+  if(al<=0)return;halka(px,py,R*g,1,al);const ty=kl((R-190)/100);
+  ic.forEach(([dx,dy,r,f,yr,sat,p],j)=>{const k=ar(t,a+.6+j*.35,a+1.2+j*.35);nokta(px+dx*R,py+dy*R,r*R*k,f,al);sat.forEach((s,n)=>yaz(s,px+dx*R,py+dy*R+p*R*.36+(n-(sat.length-1)/2)*p*R*1.2,'600 '+p*R+'px Poppins',yr,k*al*ty,'center'))});
+  const ya=Math.max(m*(1-q)*(q>0?0:1),0);yaz(ad,px,py+R+40,'500 28px Poppins',A,q>0?0:m*al,'center');if(q>0)yaz(ad+' fonu',px,py+R+52,'600 34px Poppins',A,q*al*(1-z),'center')});
+ const w=ar(t,3.9,4.5)*(1-ar(t,30.9,31.3));yaz('Temsilî gösterimdir, portföy oranlarını göstermez.',CX,1600,'400 26px Poppins',A,w*.65,'center');
+ yaz('Fonların değeri düşebilir. Yatırım tavsiyesi değildir.',CX,1500,'400 30px Poppins',A,ar(t,32,32.8)*.85,'center');
+ yazilar(t,S);ust('Bölüm 2')};
+</script></body></html>

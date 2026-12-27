@@ -3,7 +3,7 @@ var LG;const x=document.getElementById("c").getContext('2d'),SURE=33;
 const kl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),e=v=>{v=kl(v);return v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2},ar=(t,a,b)=>e((t-a)/(b-a)),l=(a,b,k)=>a+(b-a)*k;
 const G='#C49C56',CX=540,CY=1090,R=370;
 // [baş, son, Poppins satırları, Playfair satırı]
-const S=[[0,3.4,['Herkes fon','konuşuyor.'],'Ama fon tam olarak ne?'],[3.4,7.6,['Bu, sizin paranız.'],'Bunlar da başkalarının.'],[7.6,12.6,['Hepsi tek havuzda','toplanıyor.'],'Adı: yatırım fonu.'],[12.6,17.8,['Havuzu portföy','yöneticileri yönetir.'],'Siz pay sahibi olursunuz.'],[17.8,23,['Havuzun değeri','artabilir,'],'azalabilir de.'],[23,28,['Fonları ayıran şey:'],'içindekiler.'],[28,33,['Sıradaki bölüm:'],'para piyasası fonu.']];
+const S=[[0,3.4,['Herkes fon','konuşuyor.'],'Ama fon tam olarak ne?'],[3.4,7.6,['Bu, sizin paranız.'],'Bunlar da başkalarının.'],[7.6,12.6,['Hepsi tek havuzda','toplanıyor.'],'Adı: yatırım fonu.'],[12.6,17.8,['Havuzu portföy','yöneticileri yönetir.'],'Siz pay sahibi olursunuz.'],[17.8,23,['Havuzun değeri','artabilir,'],'azalabilir de.'],[23,28,['Fonları ayıran şey:'],'içindekiler.'],[28,33,['Peki kaç çeşit','fon var?'],'Bir sonraki bölümde.']];
 let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647,N=46,P=[];
 for(let i=0;i<N;i++){const r=(R-58)*Math.sqrt((i+3)/(N+2)),a=i*2.39996;P.push({hx:r*Math.cos(a),hy:r*Math.sin(a),sx:100+(i%6)*176+(Math.floor(i/6)%2?44:-24)+(rnd()-.5)*96,sy:740+Math.floor(i/6)*112+(rnd()-.5)*60,f:rnd()*6.28,c:['#E3D3B6','#8A7360','#6B5545'][(i*5+Math.floor(i/6)*2+(rnd()>.5?1:0))%3],d:rnd()})}
 function nokta(px,py,r,f,al=1){if(r<=0||al<=0)return;x.globalAlpha=al;x.fillStyle=f;x.beginPath();x.arc(px,py,r,0,7);x.fill();x.globalAlpha=1}
@@ -30,8 +30,8 @@ window.ciz=t=>{
   if(!i){nokta(px,CY,128*k,G,iki);yaz('Altın',px,CY+15,'600 44px Poppins','#1B1612',ar(t,z+.4,z+.8)*iki,'center')}
   else{[[-68,-62,72,'#E3D3B6'],[76,-34,62,'#C49C56'],[-6,84,76,'#6B5545']].forEach(([a,b,s,f])=>nokta(px+a,CY+b,s*k,f,iki));yaz('?',px-68,CY-40,'600 60px Poppins','#1B1612',k*iki,'center');yaz('?',px+76,CY-14,'600 54px Poppins','#1B1612',k*iki,'center');yaz('?',px-6,CY+106,'600 60px Poppins','#FAF3E9',k*iki,'center')}
   yaz(ad,px,CY+278,'600 38px Poppins','#FAF3E9',iki,'center')})}
- const son=ar(t,28.3,29.2);if(son>0){halka(CX,CY,300*son,1,son);[[-112,-88,112,'#E3D3B6','#1B1612'],[122,-66,96,G,'#1B1612'],[-4,132,112,'#6B5545','#FAF3E9']].forEach(([a,b,s,f,r],i)=>{const k=ar(t,28.8+i*.25,29.5+i*.25);nokta(CX+a,CY+b,s*k,f);yaz('?',CX+a,CY+b+32,'600 88px Poppins',r,k,'center')});
-  yaz('Fonların değeri düşebilir. Yatırım tavsiyesi değildir.',CX,1500,'400 30px Poppins','#FAF3E9',son*.85,'center')}
+ const son=ar(t,28.3,29);if(son>0){[[320,890],[760,890],[320,1290],[760,1290]].forEach(([px,py],i)=>{const k=ar(t,28.4+i*.3,29.2+i*.3);halka(px,py,170*k,1,k);nokta(px,py,104*k,['#C49C56','#E3D3B6','#8A7360','#C49C56'][i]);yaz('?',px,py+36,'600 100px Poppins','#1B1612',k,'center')});
+  yaz('Fonların değeri düşebilir. Yatırım tavsiyesi değildir.',CX,1540,'400 30px Poppins','#FAF3E9',son*.85,'center')}
  S.forEach(([a,b,P1,em],i)=>{const g=i?ar(t,a,a+.45):1,o=i<6?1-ar(t,b-.3,b):1,al=g*o;if(al<=0||t<a||t>b+.01)return;const dy=(1-g)*26;
   P1.forEach((s,j)=>yaz(s,84,448+j*88+dy,'700 76px Poppins','#FAF3E9',al));const eg=i?ar(t,a+.8,a+1.3):ar(t,.9,1.5);yaz(em,84,448+P1.length*88+8+(1-eg)*20,'italic 500 80px "Playfair Display"','#D7B066',eg*o)});
  if(window.LG){const h=80,w=LG.width/LG.height*h;x.drawImage(LG,84,258,w,h)}yaz('Bölüm 1',996,312,'500 32px Poppins','#D7B066',1,'right');
