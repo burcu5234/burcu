@@ -18,7 +18,7 @@ Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZ
 | 27,1-31,4 | Peki bu para nereye yatırılıyor? İşte o, fonun çeşidine göre değişiyor. | Dört kartlık yelpaze |
 | 31,5-36 | Fon çeşitlerini de bir sonraki videoda anlatalım. | Logo, yasal not |
 
-Uyum ön kontrolü (metin): GEÇTİ.
+Uyum ön kontrolü (metin): GEÇTİ. Görüntü: DÜZELT, fon çeşidi kartları eşitlendi ve ok sağa çevrildi; düzeltilen kare ikinci kez uyum editörüne gösterilmedi.
 
 ## Bölüm 2: Fon çeşitleri (36 sn, sessiz taslak: cikti/bolum2.mp4)
 | Süre | Seslendirme | Görüntü |
