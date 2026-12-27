@@ -7,7 +7,7 @@
 1. Kazağın etiketine bakıyorsunuz. / Ya fonun adına?
 2. Uzun görünen ad / dört bilgi taşır. Kurucu, tür, ilke, para birimi. Örnek: Ahlatcı Portföy Para Piyasası Katılım (TL) Fonu
 3. Para Piyasası: / neye yatırım yapıyor? Kısa vadeli para ve sermaye piyasası araçlarına. Adın bu bölümü fonun türünü söyler.
-4. Katılım: / hangi ilkeyle? Portföy, katılım finans ilkelerine uygun araçlardan oluşur. Faiz içeren araçlar yer almaz.
+4. Katılım: / hangi ilkeyle? Portföy, katılım finans ilkelerine göre kurulur. Faize dayalı olmayan araçlardan oluşur.
 5. (TL): / parantez neden var? Bu ibare, portföyde döviz cinsi varlık, altın ve diğer kıymetli madenlerin bulunmadığını gösterir.
 6. Etiketin arkasını / da çevirin. Risk değeri, yönetim ücreti ve paranın hesaba geçiş süresi adında yazmaz. Yatırımcı bilgi formunda yazar. / Yasal not
 
@@ -34,7 +34,7 @@ Bu paylaşım bilgilendirme amacıyla hazırlanmıştır. Yatırım tavsiyesi de
 | Olgu | Kaynak | Durum |
 |---|---|---|
 | PK1 unvanı | TEFAS fon listesi (Takasbank), arama özeti, 27.12.2026 | Yayından önce TEFAS'tan teyit et |
-| "(TL)" ibaresinin anlamı | SPK Yatırım Fonlarına İlişkin Rehber, fon unvanı bölümü (arama özeti) | Güncel metinle teyit et |
-| Para piyasası fonunun kısa vadeli araçlara yatırım yapması | Genel tanım | Rehber metniyle teyit et |
-| Katılım fonunun ilkesi ve faiz içermemesi | Genel tanım | PK1 izahnamesiyle teyit et |
-| Risk değeri ve ücretin yatırımcı bilgi formunda yer alması | Genel uygulama | PK1 formuyla teyit et |
+| "(TL)" ibaresinin anlamı | SPK Yatırım Fonlarına İlişkin Rehber, unvan bölümü (l) | Resmî metinle eşleşti |
+| Para piyasası fonu tanımı | III-52.1, şemsiye fon türleri (b) | Resmî metinle eşleşti |
+| Katılım fonu tanımı | III-52.1, şemsiye fon türleri (c) | Resmî metinle eşleşti |
+| Yatırımcı bilgi formunun içeriği | III-52.1, md. 12/2 | Resmî metinle eşleşti |

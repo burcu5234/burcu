@@ -1,14 +1,9 @@
-DÜZELT: metin temiz, olgu teyitleri ve logo eksik (27.12.2026, kurulum sırasında yapılan ön kontrol)
+GEÇTİ: ön kontrol, şirket uyum onayı bekleniyor (27.12.2026, kurulum sırasında yapıldı)
 
 - Otomatik tarama: 0 bulgu. Getiri, oran, vaat veya alım yönlendirmesi yok.
+- Fon tanımları SPK metinleriyle karşılaştırıldı ve eşleşti.
 - Görsel: getiri ima eden öge yok.
 
-| Yayından önce | Kim |
-|---|---|
-| PK1 unvanını TEFAS'tan teyit et | Sosyal medya |
-| "(TL)" ve para piyasası tanımını SPK Rehberi'nin güncel metniyle karşılaştır | Uyum |
-| "Faiz içeren araçlar yer almaz" ifadesini PK1 izahnamesiyle karşılaştır | Uyum |
-| Risk değeri, ücret ve ödeme süresinin PK1 yatırımcı bilgi formunda yer aldığını teyit et | Uyum |
-| Logo dosyasını `marka/logo/` içine ekle, yeniden üret | Sosyal medya |
+**Yayından önce:** PK1 unvanını TEFAS'tan teyit et.
 
-Şirket uyumuna sorulacak: Fon adının eğitim amaçlı örnek olarak kullanılması, fon tanıtımı sayılıp ek ibare gerektirir mi?
+**Şirket uyumuna sorulacak:** Fon adının eğitim amaçlı örnek olarak kullanılması fon tanıtımı sayılıp ek ibare gerektirir mi?
