@@ -19,6 +19,7 @@ Yayımlanan her içerikten sonra bu dosyaya tarih, konu ve serisiyle bir satır 
 |---|---|---|---|
 | 27.12.2026 | Etiketi okumak | Fon Okuryazarı | Konu beğenilmedi, yayımlanmayacak |
 | 27.12.2026 | Nitelikli yatırımcı sınırı 10 → 50 milyon TL | Gündem açıklaması | Instagram'da paylaşılması önerilmedi (dar kitle, hassas dönem); uyum onayıyla BS1 yatırımcısına doğrudan veya LinkedIn |
+| 27.12.2026 | Fon tam olarak ne? (para piyasası, altın, katılım) | Finansın İçinden | Kullanıcı onayı ve şirket uyumu bekleniyor |
 
 ## Kullanıcı geri bildirimi
 - Pilot (Etiketi okumak): Renkler ve tasarım dili onaylandı, sonraki içeriklerde korunur. Konu beğenilmedi; fon adı veya unvan çözümleme konusu tekrar önerilmez.
@@ -42,4 +43,5 @@ YouTube görüntülemeleri; reklam payı bilinmiyor. Instagram profilleri giriş
 - Mevcut seri: **Finansın İçinden** (1. bölüm valör, 3. bölüm arbitraj). Yeni kavram serisi açmak yerine bu seri sürdürülür.
 
 ## Asıl beklenti (kullanıcı, 27.12.2026)
-"Herkes aynı şeyi paylaşıyor." Rakip uyarlaması istenmiyor. Strateji metni, fikir listesi, fon yöneticisi serisi ve aylık fon dağılımı da reddedildi. Aranan: sektörde kimsenin paylaşmadığı içerik. İlk deneme: "Altın fonumuz size göre olmayabilir" (yanıt bekleniyor).
+"Herkes aynı şeyi paylaşıyor." Rakip uyarlaması istenmiyor. Strateji metni, fikir listesi, fon yöneticisi serisi ve aylık fon dağılımı da reddedildi. Aranan: sektörde kimsenin paylaşmadığı içerik. İlk deneme: "Altın fonumuz size göre olmayabilir" (beğenilmedi).
+Netleşen brief: fonu haberlerden duymuş ama ne olduğunu bilmeyen kişiye para piyasası, altın ve katılım fonunu sade anlatmak. Fon olaylarına görselde ve açıklamada değinilmez.
