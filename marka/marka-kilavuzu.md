@@ -44,3 +44,6 @@ Kaçınılacaklar: yükselen ok, altın külçe yığını, para destesi, ışı
 Kurumsal ama soğuk değil. Finans bilmeyen birinin ilk okuyuşta anlayacağı cümleler, siz dili. Emoji ve ünlem yok denecek kadar az.
 Kalıplaşmış cümlelerden kaçın: "Peki ya...", "İşte tam da bu noktada", "sadece X değil, aynı zamanda Y", "geleceğinize yatırım yapın", "finansal özgürlük".
 Açıklama metni görselde yazanı tekrar etmez; bir örnek, bağlam veya soru ekler.
+
+## Video kapanışı
+Kapanış ekranında her zaman yalnızca logo olur: başlık, "Takip edin", yasal not veya bölüm adı konmaz. Yasal not kapanıştan hemen önceki sahnede yer alır. (Kullanıcı kuralı, 27.12.2026)

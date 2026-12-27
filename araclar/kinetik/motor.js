@@ -9,5 +9,9 @@ function koy(el,t,g,c,o={}){const {dx=0,dy=60,r=0,r1=0,s=.96,b=22,gs=.5,cs=.28,t
  el.style.transform=`translate(${x+l(dx,0,k)}px,${y+l(dy,0,k)+cy*q}px) rotate(${l(r,r1,k)}deg) scale(${l(s,1,k)*olc})`;return n*(1-q)}
 let ALT=[];
 function altKur(L){const kok=$('#alt');L.forEach(([a,b,m])=>{const d=document.createElement('div');d.className='alt';const W=m.split(' ').map(w=>{const i=document.createElement('span');i.textContent=w.replace(/\*/g,'');if(w.includes('*'))i.className='v';d.append(i,' ');return i});kok.append(d);ALT.push([a,b,d,W])})}
-function altCiz(t){ALT.forEach(([a,b,d,W])=>{const ac=t>=a&&t<b;d.style.visibility=ac?'visible':'hidden';if(!ac)return;const ad=Math.min(.2,(b-a)*.62/W.length);d.style.opacity=1-kl((t-b+.1)/.1);W.forEach((w,i)=>{const k=ar(t,a+i*ad,.26);w.style.opacity=k;w.style.filter=k<.98?`blur(${(1-k)*12}px)`:'none';w.style.transform=`translateY(${(1-k)*16}px)`})})}
+function altCiz(t){ALT.forEach(([a,b,d,W,Z])=>{const ac=t>=a&&t<b;d.style.visibility=ac?'visible':'hidden';if(!ac)return;const ad=Math.min(.2,(b-a)*.62/W.length);d.style.opacity=1-kl((t-b+.1)/.1);W.forEach((w,i)=>{const k=ar(t,Z?Z[i]-.05:a+i*ad,.26);w.style.opacity=k;w.style.filter=k<.98?`blur(${(1-k)*12}px)`:'none';w.style.transform=`translateY(${(1-k)*16}px)`})})}
 const yazi=(s,t,a,d)=>s.slice(0,Math.round(kl((t-a)/d)*s.length));
+// Sesle eşlenmiş altyazı: [[cümle, [kelime başlangıçları]], ...], son = son cümlenin bitişi
+function altSes(L,son){altKur(L.map(([m,w],i)=>[w[0]-.04,i<L.length-1?L[i+1][1][0]-.05:son,m]));ALT.forEach((a,i)=>a[4]=L[i][1])}
+// Video saniyesini sahne saniyesine çevirir; ilk çıpadan önce ikisi aynıdır
+function harita(H,t){if(t<H[0][0])return t;let i=0;while(i<H.length-2&&t>=H[i+1][0])i++;const [a,b]=H[i],[c,d]=H[i+1];return b+(t-a)*(d-b)/(c-a)}

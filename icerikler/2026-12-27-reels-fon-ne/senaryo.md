@@ -5,7 +5,7 @@
 **Serinin imzası:** Fon bölümleri "Herkes ... konuşuyor. Ama ... ne?" kalıbıyla açılır, her bölüm aynı dairenin içini açar ve sıradaki bölümü söyleyerek kapanır.
 **Ses:** Sakin, sohbet eder gibi; saniyede en çok 2,5 kelime. Müzik çok geride, ritimsiz.
 
-## Bölüm 1: Fon tam olarak ne? (36 sn, `kinetik/bolum1.html`): metin kullanıcı onaylı, değiştirilmez
+## Bölüm 1: Fon tam olarak ne? (38,4 sn, `kinetik/bolum1.html`, seslendirme: ElevenLabs Zuhal): metin kullanıcı onaylı, değiştirilmez
 Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZoQLV). İri sıkı başlık, bulanıktan netleşen kelimeler, eğik gelen beyaz kartlar, kontur rakam, kart yelpazesi, daire geçişli final. Düz daireli ilk taslak ve 3B küre filmi beğenilmedi.
 
 | Süre | Seslendirme | Görüntü |
@@ -16,7 +16,8 @@ Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZ
 | 16,7-22 | Havuzu portföy yöneticileri yönetiyor. Siz de koyduğunuz para oranında pay sahibi oluyorsunuz. | Yönetenler ve pay kartı |
 | 22,1-27 | Havuzun değeri artarsa payınızın değeri de artar. Düşerse, o da düşer. | İki çubuk birlikte artar, eşit sürede başlangıcın altına iner |
 | 27,1-31,4 | Peki bu para nereye yatırılıyor? İşte o, fonun çeşidine göre değişiyor. | Dört kartlık yelpaze |
-| 31,5-36 | Fon çeşitlerini de bir sonraki videoda anlatalım. | Logo, yasal not |
+| 32-36 | Fon çeşitlerini de bir sonraki videoda anlatalım. | "Fon çeşitleri bir sonraki videoda" ve yasal not |
+| 36-38,4 | (ses yok) | Koyu zeminde yalnızca logo |
 
 Uyum ön kontrolü (metin): GEÇTİ. Görüntü: DÜZELT, fon çeşidi kartları eşitlendi ve ok sağa çevrildi; düzeltilen kare ikinci kez uyum editörüne gösterilmedi.
 

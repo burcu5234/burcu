@@ -13,6 +13,7 @@ Aynı bilgiyi başka dosyaya kopyalama; bu dosyalara bağlan.
 ## Komutlar
 - `/aylik-plan [ay]` → `takvim/YYYY-MM.md`
 - `/icerik [brief]` → `icerikler/YYYY-MM-DD-konu/`
+- `/kinetik-reels [metin veya konu]` → seslendirmeli, hareketli yazılı Reels (`cikti/*.mp4`)
 - `/rapor [veri]` → `raporlar/YYYY-MM.md`
 
 ## Değişmez kurallar
