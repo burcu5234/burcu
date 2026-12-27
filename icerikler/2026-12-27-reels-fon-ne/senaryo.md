@@ -21,16 +21,26 @@ Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZ
 
 Uyum ön kontrolü (metin): GEÇTİ. Görüntü: DÜZELT, fon çeşidi kartları eşitlendi ve ok sağa çevrildi; düzeltilen kare ikinci kez uyum editörüne gösterilmedi.
 
-## Bölüm 2: Fon çeşitleri (36 sn, sessiz taslak: cikti/bolum2.mp4)
-| Süre | Seslendirme | Görüntü |
-|---|---|---|
-| 0-3,8 | Fonun ne olduğunu öğrendik. Peki kaç çeşidi var? | Bölüm 1'in son karesinden devam |
-| 3,8-9,4 | Para piyasası fonu var. Parayı, vadesinin dolmasına az kalmış araçlara yatırır. | Mevduat, ters repo, bono ve tahvil |
-| 9,4-14,4 | Altın fonu var. Ağırlıkla altına ve altına dayalı araçlara yatırır. | Altın; önceki fon aşağıya iner |
-| 14,4-19,6 | Hisse senedi fonu var. Ağırlıkla şirketlerin hisselerine yatırır. | Hisseler |
-| 19,6-25,4 | Katılım fonu var. İçinde faize dayalı araç bulunmaz. Altın katılım fonu da bunlardan biri. | Kira sertifikası, katılma hesabı, altın |
-| 25,4-31 | Başka çeşitler de var. Her birinin içi de riski de farklı. | Dört fon yan yana |
-| 31-36 | Bu dördünü tek tek anlatacağız. Bir sonraki videoda para piyasası fonu var. | Para piyasası fonu büyür, yasal not |
+## Bölüm 2: Fon çeşitleri (yaklaşık 65 sn, `kinetik/bolum2.html`)
+**Durum:** Sessiz taslak hazır, süreler tahminî. Seslendirme bekliyor (ElevenLabs kredisi bitti, 27.12.2026). Ses gelince kelime başlangıçları JSON olarak `python3 kinetik/zaman2.py kelimeler.json` ile verilir; sahneler, altyazı ve geçiş sesleri kendiliğinden yeniden zamanlanır.
+**Dayanak:** III-52.1 md. 6/1 (10 şemsiye fon türü), md. 1/2 (kapsam dışı fonlar). "Hisse senedi yoğun fon" ayrı tür değil, niteliktir (md. 6/2).
+
+Fonun ne olduğunu öğrendik. Peki kaç çeşidi var? Yatırım fonları tebliğinde on tür var.
+1. Para piyasası fonu, vadesinin dolmasına az kalmış araçlara yatırır.
+2. Borçlanma araçları fonu, ağırlıkla tahvil ve bono gibi araçlara.
+3. Hisse senedi fonu, ağırlıkla şirketlerin hisselerine.
+4. Kıymetli madenler fonu, ağırlıkla altın ve gümüş gibi madenlere. Altın fonu buna bir örnek.
+5. Fon sepeti fonu, ağırlıkla başka fonlara.
+6. Katılım fonunda faize dayalı araç bulunmaz.
+7. Değişken fon, bu kalıplardan birine girmez. Dağılımı değişebilir.
+8. Serbest fon, yalnızca nitelikli yatırımcılara satılır.
+9. Garantili fonda, vadede ödenecek tutar baştan belirlenir. Fon bunu karşılayamazsa eksiğini garantör tamamlar. Bu tutar, yatırılan paranın tamamı olmayabilir.
+10. Koruma amaçlı fonda ise belirlenen tutarı ödemek yalnızca hedeftir, garanti değildir.
+
+Borsa yatırım fonları, gayrimenkul ve girişim sermayesi fonları ise ayrı kurallara tabi.
+Her birinin riski farklı. Değeri artabilir de düşebilir de. Bir sonraki videoda para piyasası fonunu anlatalım.
+
+Şirket uyumuna: Serbest kartındaki kısa nitelikli yatırımcı notu yeterli mi?
 
 ## Bölüm 3: Para piyasası fonu ne? (yaklaşık 32 sn)
 Herkes para piyasası fonu konuşuyor. Ama içinde ne var?

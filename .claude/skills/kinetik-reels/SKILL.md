@@ -32,6 +32,7 @@ Onaylı örnek: `icerikler/2026-12-27-reels-fon-ne/kinetik/bolum1.html`. Yeni b�
 5. **Geçiş sesleri:** `olaylarN.json` (biçim `araclar/kinetik/ses.py` içinde).
 6. **Kontrol kareleri:** `node araclar/kinetik/render.js bolumN.html KLASOR 0,2,5,...` Taşma, üst üste binme, boş kare ara; her geçişten ardışık birkaç kareye bak.
 7. **Üretim:** `araclar/kinetik/uret.sh bolumN.html sesN.mp3 olaylarN.json cikti/bolumN.mp4 SURE [NEFES_SN NEFES_SURE]` (yaklaşık 40 sn).
+   Ses henüz yoksa SES yerine `-` yaz: altyazılı sessiz taslak çıkar. Çok sahneli bölümlerde `kinetik/zaman2.py` + `bolum2.html` düzenini kopyala; tüm zamanlar kelime listesinden hesaplanır.
 8. **Uyum:** Örnek kareleri ve ekran yazılarını `uyum-editoru` ajanına ver; DURDUR varsa final diye sunma. Sonra videoyu kullanıcıya gönder.
 
 Bağımlılıklar: Playwright/Chromium, ffmpeg, Python numpy.
