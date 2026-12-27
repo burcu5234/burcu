@@ -1,0 +1,29 @@
+@font-face{font-family:"Poppins";font-weight:400;font-style:normal;src:url(../marka/fontlar/poppins-latin-ext-400-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:"Poppins";font-weight:400;font-style:normal;src:url(../marka/fontlar/poppins-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Poppins";font-weight:500;font-style:normal;src:url(../marka/fontlar/poppins-latin-ext-500-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:"Poppins";font-weight:500;font-style:normal;src:url(../marka/fontlar/poppins-latin-500-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Poppins";font-weight:600;font-style:normal;src:url(../marka/fontlar/poppins-latin-ext-600-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:"Poppins";font-weight:600;font-style:normal;src:url(../marka/fontlar/poppins-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Poppins";font-weight:700;font-style:normal;src:url(../marka/fontlar/poppins-latin-ext-700-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:"Poppins";font-weight:700;font-style:normal;src:url(../marka/fontlar/poppins-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Playfair Display";font-weight:500;font-style:italic;src:url(../marka/fontlar/playfair-display-latin-ext-500-italic.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:"Playfair Display";font-weight:500;font-style:italic;src:url(../marka/fontlar/playfair-display-latin-500-italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+:root{--aci-kahve:#1B1612;--kahve:#35251D;--orta-kahve:#554538;--krem:#F6F2EA;--kirik-beyaz:#F2F0F3;--krem-yazi:#FAF3E9;--gold:#C49C56;--acik-gold:#D7B066;--koyu-gold:#816337}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins;background:#777;width:1080px}
+.kare{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--aci-kahve);color:var(--krem-yazi);padding:84px}
+.kare.dikey{height:1920px;padding:250px 84px 340px}
+.kare.acik{background:var(--krem);color:var(--kahve)}
+/* Başlık imzası: Poppins kalın + Playfair italik gold ikinci satır */
+.baslik{font-weight:700;font-size:78px;line-height:1.14;letter-spacing:-.015em}
+.baslik em{display:block;font-family:"Playfair Display";font-weight:500;font-style:italic;font-size:1.08em;letter-spacing:0;color:var(--acik-gold)}
+.acik .baslik em{color:var(--koyu-gold)}
+.govde{font-size:36px;line-height:1.5;font-weight:400}
+.yasal{font-size:24px;line-height:1.45;opacity:.78}
+.ust{display:flex;justify-content:space-between;align-items:center;height:76px;position:relative;z-index:5}
+.sayac{font-size:26px;font-weight:500;color:var(--acik-gold);font-variant-numeric:tabular-nums}
+.acik .sayac{color:var(--koyu-gold)}
+/* render.js marka/logo dosyasını yerleştirir; dosya yoksa TASLAK alanı görünür */
+.logo{height:76px;min-width:236px;display:flex;align-items:center}
+.logo img{height:76px;width:auto}
+.logo.eksik{border:2px dashed currentColor;opacity:.45;justify-content:center;font-size:24px}
