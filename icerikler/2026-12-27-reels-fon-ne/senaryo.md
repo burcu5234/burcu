@@ -16,8 +16,8 @@ Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZ
 | 16,7-22 | Havuzu portföy yöneticileri yönetiyor. Siz de koyduğunuz para oranında pay sahibi oluyorsunuz. | Yönetenler ve pay kartı |
 | 22,1-27 | Havuzun değeri artarsa payınızın değeri de artar. Düşerse, o da düşer. | İki çubuk birlikte artar, eşit sürede başlangıcın altına iner |
 | 27,1-31,4 | Peki bu para nereye yatırılıyor? İşte o, fonun çeşidine göre değişiyor. | Dört kartlık yelpaze |
-| 32-36 | Fon çeşitlerini de bir sonraki videoda anlatalım. | "Fon çeşitleri bir sonraki videoda" ve yasal not |
-| 36-38,4 | (ses yok) | Koyu zeminde yalnızca logo |
+| 32-36 | Fon çeşitlerini de bir sonraki videoda anlatalım. | Büyük "Fon çeşitleri bir sonraki videoda", en altta "Yatırım tavsiyesi değildir." |
+| 36-38,4 | (ses yok) | Düz koyu zeminde yalnızca logo, hareketsiz |
 
 Uyum ön kontrolü (metin): GEÇTİ. Görüntü: DÜZELT, fon çeşidi kartları eşitlendi ve ok sağa çevrildi; düzeltilen kare ikinci kez uyum editörüne gösterilmedi.
 
@@ -58,7 +58,7 @@ Yani katılım tek bir fon değil, bir ilke. Para piyasası fonunun da altın fo
 Değeri, içinde ne olduğuna göre artar veya azalır.
 Sırada hangi fon olsun? Yorumlara yazın.
 
-Her bölümün son karesinde: "Fonların değeri düşebilir. Yatırım tavsiyesi değildir."
+Her bölümde kapanıştan önceki sahnenin en altında: "Yatırım tavsiyesi değildir." Kapanış: düz zeminde yalnızca logo. Değer düşebilir bilgisi her bölümün anlatımında mutlaka geçer.
 
 ## Açıklama metni (Bölüm 1)
 Bir arkadaşınız "fon aldım" dediğinde başınızı sallayıp geçtiyseniz bu seri sizin için.

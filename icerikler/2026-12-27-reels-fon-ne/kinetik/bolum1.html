@@ -16,7 +16,7 @@ body *{box-sizing:border-box}.m{position:absolute;visibility:hidden;transform-or
 .cik{font-family:"Playfair Display";font-style:italic;font-size:46px;padding:14px 34px 18px;border-radius:44px;background:#fff;color:var(--g);box-shadow:var(--s);white-space:nowrap}
 .bal{width:330px;height:190px;border-radius:32px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:38px;letter-spacing:-.02em;box-shadow:var(--s)}
 .tl{border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
-#kap{position:absolute;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(circle at 50% 42%,#40281B,#23140D);visibility:hidden;color:#F6EEE2;overflow:hidden}#kap i{position:absolute;border-radius:50%;border:70px solid rgba(255,235,205,.03)}
+#kap{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#2B1A12;visibility:hidden;color:#F6EEE2;overflow:hidden}#kap i{position:absolute;border-radius:50%;border:70px solid rgba(255,235,205,.03)}
 </style><body>
 <div id="fon"><i style="width:1500px;height:1500px;left:-420px;top:80px"></i><i style="width:900px;height:900px;left:520px;top:1080px"></i><i id="isik"></i></div>
 <!-- 1 -->
@@ -44,10 +44,10 @@ body *{box-sizing:border-box}.m{position:absolute;visibility:hidden;transform-or
 <div class="m gr" id="g1" style="left:0;width:1080px;text-align:center;top:270px;font-size:76px">Peki bu para</div><div class="m b" id="g2" style="left:0;width:1080px;text-align:center;top:366px;font-size:190px">nereye</div><div class="m b" id="g3" style="left:0;width:1080px;text-align:center;top:548px;font-size:150px">yatırılıyor<span class="v">?</span></div>
 <div id="yelpaze"></div><div class="m hap" id="g4" style="left:50%;margin-left:-300px;width:600px;text-align:center;top:1300px;padding:20px 0;font-size:42px">Fonun <span style="color:#DDB677">çeşidine</span> göre</div>
 <div id="alt"></div>
-<!-- 8 sonraki bölüm + yasal not -->
-<div class="m b" id="h2" style="left:0;width:1080px;text-align:center;top:640px;font-size:146px">Fon çeşitleri</div><div class="m p" id="h3" style="left:0;width:1080px;text-align:center;top:800px;font-size:88px;color:#A17634">bir sonraki videoda</div><div class="m" id="h5" style="left:0;width:1080px;text-align:center;top:1040px;font-size:38px;font-weight:500;line-height:1.45;color:#5B4A3E">Fonların değeri düşebilir.<br>Yatırım tavsiyesi değildir.</div>
-<!-- 9 kapanış: YALNIZCA LOGO -->
-<div id="kap"><i style="width:1500px;height:1500px;left:-420px;top:80px"></i><i style="width:900px;height:900px;left:520px;top:1080px"></i><img class="m" id="h1" style="left:230px;top:868px;width:620px"></div>
+<!-- 8 sonraki bölüm -->
+<div class="m b" id="h2" style="left:0;width:1080px;text-align:center;top:530px;font-size:230px">Fon</div><div class="m b" id="h4" style="left:0;width:1080px;text-align:center;top:735px;font-size:216px">çeşitleri</div><div class="m p" id="h3" style="left:0;width:1080px;text-align:center;top:1000px;font-size:104px;color:#A17634">bir sonraki videoda</div><div class="m" id="h5" style="left:0;width:1080px;text-align:center;top:1550px;font-size:38px;font-weight:500;color:#5B4A3E">Yatırım tavsiyesi değildir.</div>
+<!-- 9 kapanış: düz zemin, YALNIZCA LOGO, hareketsiz -->
+<div id="kap"><img id="h1" style="position:absolute;left:230px;top:868px;width:620px"></div>
 <script src="../../../araclar/kinetik/motor.js"></script><script>
 const SURE=38.4,ek=(k,c,s,h)=>{const d=document.createElement('div');d.className='m '+c;d.style.cssText=s;d.innerHTML=h;$(k).append(d);return d};
 const B=[[5.5,11.3,'PARANIZ','Bir miktar para'],[11.4,16.6,'HAVUZ','Tek bir havuz'],[16.7,22,'YÖNETİM','Kim yönetiyor?'],[22.1,27,'DEĞER','Artar da düşer de']];
@@ -88,7 +88,7 @@ window.ciz=g=>{altCiz(g);const t=harita(H,g);
  koy($('#g1'),t,27.05,31.5);koy($('#g2'),t,27.5,31.5,{dy:110,b:34});koy($('#g3'),t,27.9,31.5,{dy:90,b:28});
  YP.forEach((e,i)=>{const g=28.9+i*.14,k=i-1.5;koy(e,t,g,31.500,{dy:900,dx:-k*90,r:40*Math.sign(k),r1:k*11,b:0,gs:.75,olc:.94,x:k*192,y:Math.abs(k)*k*0+Math.pow(Math.abs(k),2)*30+Math.sin(t*1.6+i)*5,cy:60})});koy($('#g4'),t,29.9,31.5,{dy:30,s:.3,b:6,gs:.45});
  // 8 sonraki bölüm, 9 kapanış (yalnızca logo)
- koy($('#h2'),t,31.75,35.1,{dy:90,b:28});koy($('#h3'),t,32.4,35.1,{dy:50});koy($('#h5'),t,32.2,35.1,{dy:30,b:8});
- const K=$('#kap');K.style.visibility=t>35.1?'visible':'hidden';K.style.clipPath=`circle(${ar(t,35.1,.6,yum)*1240}px at 540px 960px)`;koy($('#h1'),t,35.45,99,{dy:0,s:.5,b:12,gs:.7})};
+ koy($('#h2'),t,31.75,35.1,{dy:110,b:34});koy($('#h4'),t,31.95,35.1,{dy:90,b:30});koy($('#h3'),t,32.4,35.1,{dy:50});koy($('#h5'),t,31.9,35.1,{dy:0,b:0,s:1,cy:0});
+ const K=$('#kap');K.style.visibility=t>35.1?'visible':'hidden';K.style.opacity=kl((t-35.1)/.3)};
 window.hazirla=async u=>{$('#h1').src=u;await $('#h1').decode();for(const f of['800 90px Poppins','700 40px Poppins','600 40px Poppins','500 40px Poppins','400 30px Poppins','italic 500 60px "Playfair Display"'])await document.fonts.load(f,'Aığşç?₺');await document.fonts.ready};
 </script></body></html>

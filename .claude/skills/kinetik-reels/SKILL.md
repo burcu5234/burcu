@@ -8,8 +8,8 @@ argument-hint: "[onaylı metin veya bölüm konusu]"
 Onaylı örnek: `icerikler/2026-12-27-reels-fon-ne/kinetik/bolum1.html`. Yeni bölüme bu dosyayı kopyalayarak başla, sahne içeriklerini değiştir.
 
 ## Değişmez kurallar
-- **Kapanış: yalnızca logo.** Koyu zeminde `marka/logo/koyu-zemin.png`, ortada, tek başına. Başlık, "Takip edin", bölüm adı veya yasal not konmaz.
-- Yasal not ("Fonların değeri düşebilir. Yatırım tavsiyesi değildir.") kapanıştan hemen önceki sahnede, en az 2,5 sn okunur kalır.
+- **Kapanış: düz zeminde yalnızca logo, hareketsiz.** Tek renk #2B1A12, `marka/logo/koyu-zemin.png` ortada. Desen, ışık, logo animasyonu, başlık, "Takip edin" yok. 0,3 sn yumuşak geçişle gelir.
+- "Yatırım tavsiyesi değildir." kapanıştan önceki sahnenin en altında (y=1550, 38 px), altyazının altında, en az 2,5 sn görünür. O sahnenin ortasında yalnızca büyük başlık ve "bir sonraki videoda" bulunur. Fonun değerinin düşebileceği anlatımda mutlaka geçer.
 - Kullanıcının onayladığı metin aynen seslendirilir ve altyazıda aynen akar.
 - Fon veya seçenek kartları eş renk ve eş vurgulu olur; birini öne çıkarmak öneri sayılır.
 - Değer sahnesinde artış ve düşüş eşit sürede, düşüş başlangıcın altına iner. Yükselen ok, para yığını yok. Oran çağrıştıran çizimde "Temsilî gösterimdir."
@@ -23,7 +23,6 @@ Onaylı örnek: `icerikler/2026-12-27-reels-fon-ne/kinetik/bolum1.html`. Yeni b�
 - **Çıkartmalar:** Playfair italik küçük etiket, yaylanarak gelir.
 - **Liste sahnesi:** Kartlar alttan yelpaze gibi açılır, altında koyu hap etiket.
 - **Altyazı:** y=1440, en çok 5-6 kelime, önemli kelime gold (`*kelime`). 960 px'i geçmez.
-- **Geçiş:** Finale koyu daire açılarak geçilir.
 
 ## Adımlar
 1. **Metin:** Onaylı metin yoksa `metin-yazari`, sonra `uyum-editoru`; kullanıcı onayını al. 75-85 kelime yaklaşık 35 sn eder.

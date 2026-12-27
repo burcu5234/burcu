@@ -46,4 +46,4 @@ Kalıplaşmış cümlelerden kaçın: "Peki ya...", "İşte tam da bu noktada", 
 Açıklama metni görselde yazanı tekrar etmez; bir örnek, bağlam veya soru ekler.
 
 ## Video kapanışı
-Kapanış ekranında her zaman yalnızca logo olur: başlık, "Takip edin", yasal not veya bölüm adı konmaz. Yasal not kapanıştan hemen önceki sahnede yer alır. (Kullanıcı kuralı, 27.12.2026)
+Kapanış ekranında her zaman yalnızca logo olur: başlık, "Takip edin", yasal not veya bölüm adı konmaz. Zemin düz tek renktir (#2B1A12); desen, ışık, geçiş dairesi veya logo hareketi yoktur, ekran yumuşak kararmayla gelir. "Yatırım tavsiyesi değildir." kapanıştan önceki sahnenin en altında, 38 px yer alır. (Kullanıcı kuralı, 27.12.2026)
