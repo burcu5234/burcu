@@ -11,10 +11,13 @@
 - Yapay zekâ yatırımları kâra nasıl dönüşür (9–13 Kasım 2026)
 
 ## Yeni seri
-- **Fon Okuryazarı**: Gündelik bir nesne üzerinden tek bir fon kavramı. İlk bölüm: "Etiketi okumak" (pilot).
+- **Fon Okuryazarı**: Gündelik bir nesne üzerinden tek bir fon kavramı. İlk bölümün konusu seçilecek.
 
 Yayımlanan her içerikten sonra bu dosyaya tarih, konu ve serisiyle bir satır ekle.
 
 | Tarih | Konu | Seri | Durum |
 |---|---|---|---|
-| 27.12.2026 | Etiketi okumak | Fon Okuryazarı | Taslak, yayımlanmadı |
+| 27.12.2026 | Etiketi okumak | Fon Okuryazarı | Konu beğenilmedi, yayımlanmayacak |
+
+## Kullanıcı geri bildirimi
+- Pilot (Etiketi okumak): Renkler ve tasarım dili onaylandı, sonraki içeriklerde korunur. Konu beğenilmedi; fon adı veya unvan çözümleme konusu tekrar önerilmez.
