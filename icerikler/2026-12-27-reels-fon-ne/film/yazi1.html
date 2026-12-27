@@ -1,0 +1,24 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Bölüm 1 yazı katmanı</title><link rel="stylesheet" href="../../../sablonlar/marka.css"><style>html,body{margin:0;background:transparent}canvas{display:block}</style><body><canvas id="c" width="1080" height="1920"></canvas><script>
+const x=document.getElementById('c').getContext('2d'),SURE=33,FPS=24;let LG,IZ;
+const e=v=>{v=Math.max(0,Math.min(1,v));return 1-Math.pow(1-v,4)},ar=(t,a,b)=>e((t-a)/(b-a));
+const KOYU='#2B1B13',GOLD='#7E5F31';
+// [baş, son, [satır, italik mi, giriş sn]...]
+const S=[[0,3.8,['Herkes fon',0,-1],['konuşuyor.',0,-1],['Ama fon tam olarak ne?',1,1.5]],
+[4,7.4,['Bir miktar',0,4],['paranız var.',0,4.15],['Yatırım yapmak istiyorsunuz.',1,5.4]],
+[7.5,10.3,['Sizin gibi',0,7.5],['birçok kişi daha var.',1,7.9]],
+[10.5,15.4,['Herkesin parası',0,10.5],['tek bir havuzda.',0,10.65],['Adı: yatırım fonu.',1,13]],
+[15.6,20.9,['Havuzu portföy',0,15.6],['yöneticileri yönetiyor.',0,15.75],['Siz pay sahibi oluyorsunuz.',1,18]],
+[21.1,26,['Havuzun değeri',0,21.1],['artabilir,',1,21.5],['düşebilir de.',1,23.3]],
+[26.2,29.9,['Peki bu para',0,26.2],['nereye yatırılıyor?',0,26.35],['Fonun çeşidine göre değişiyor.',1,28]],
+[30.1,34,['Fon çeşitleri',0,30.1],['bir sonraki videoda.',1,30.6]]];
+function yaz(s,px,py,f,r,a,h='left'){x.globalAlpha=a;x.font=f;x.fillStyle=r;x.textAlign=h;x.fillText(s,px,py);x.globalAlpha=1}
+window.ciz=t=>{x.clearRect(0,0,1080,1920);
+ const g=x.createLinearGradient(0,0,0,850);g.addColorStop(0,'rgba(240,234,225,1)');g.addColorStop(.72,'rgba(240,234,225,.96)');g.addColorStop(1,'rgba(240,234,225,0)');x.fillStyle=g;x.fillRect(0,0,1080,850);
+ x.drawImage(LG,84,250,LG.width/LG.height*76,76);yaz('Bölüm 1',996,302,'500 30px Poppins',GOLD,1,'right');
+ for(const [a,b,...L] of S){if(t<a||t>b)continue;const o=1-ar(t,b-.35,b);L.forEach(([s,it,g0],i)=>{const k=ar(t,g0,g0+.7),y=444+i*84;if(k<=0)return;
+  x.save();x.beginPath();x.rect(0,y-84,1080,112);x.clip();yaz(s,84,y+(1-k)*70,it?'italic 500 67px "Playfair Display"':'600 70px Poppins',it?GOLD:KOYU,o*Math.min(1,k*1.4));x.restore()})}
+ const q=ar(t,18.4,19.2)*(1-ar(t,20.6,21));if(q>0){const [px,py]=IZ[Math.min(IZ.length-1,Math.round(t*FPS))],ey=1420;x.globalAlpha=q;x.strokeStyle=KOYU;x.lineWidth=3;const u=py+58;x.beginPath();x.arc(px,py,58,0,7);x.stroke();x.globalAlpha=1;
+  x.font='600 36px Poppins';const w=x.measureText('Sizin payınız').width+64;const bx=Math.max(84,Math.min(996-w,px-w/2)),by=py-178;x.globalAlpha=q;x.beginPath();x.moveTo(px,py-58);x.lineTo(px,by+68);x.stroke();x.fillStyle=KOYU;x.beginPath();x.roundRect(bx,by,w,68,34);x.fill();yaz('Sizin payınız',bx+w/2,by+47,'600 36px Poppins','#F6EFE4',q,'center')}
+ const y=ar(t,30.6,31.3);if(y>0)yaz('Fonların değeri düşebilir. Yatırım tavsiyesi değildir.',540,1610,'500 32px Poppins',KOYU,y,'center')};
+window.hazirla=async(u,iz)=>{IZ=iz;LG=new Image();LG.src=u;await LG.decode();for(const f of['600 70px Poppins','500 30px Poppins','italic 500 67px "Playfair Display"'])await document.fonts.load(f,'Aığşç?');await document.fonts.ready};
+</script></body></html>

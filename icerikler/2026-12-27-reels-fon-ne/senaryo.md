@@ -5,16 +5,18 @@
 **Serinin imzası:** Fon bölümleri "Herkes ... konuşuyor. Ama ... ne?" kalıbıyla açılır, her bölüm aynı dairenin içini açar ve sıradaki bölümü söyleyerek kapanır.
 **Ses:** Sakin, sohbet eder gibi; saniyede en çok 2,5 kelime. Müzik çok geride, ritimsiz.
 
-## Bölüm 1: Fon tam olarak ne? (33 sn, sessiz taslak: cikti/bolum1.mp4)
-| Süre | Seslendirme | Görüntü |
+## Bölüm 1: Fon tam olarak ne? (33 sn) — metin kullanıcı onaylı, değiştirilmez
+| Süre | Seslendirme | Görüntü (3B film, `film/sahne1.py`) |
 |---|---|---|
-| 0-3,4 | Herkes fon konuşuyor. Ama fon tam olarak ne? | Dağınık noktalar |
-| 3,4-7,6 | Bu, sizin paranız. Bunlar da başkalarının parası. | Gold daire, çevresine diğerleri gelir |
-| 7,6-12,6 | Hepsi tek bir havuzda toplanıyor. Bu havuzun adı yatırım fonu. | Noktalar toplanır, daire çizilir |
-| 12,6-17,8 | Havuzu portföy yöneticileri yönetir. Siz de koyduğunuz tutar oranında pay sahibi olursunuz. | "Sizin payınız" işaretlenir |
-| 17,8-23 | Havuzun değeri artarsa payınız da değerlenir. Azalırsa, o da azalır. | Havuz büyür, küçülür |
-| 23-28 | Fonları birbirinden ayıran şey ise içindekiler. | Altın fonu ve para piyasası fonu yan yana |
-| 28-33 | Peki kaç çeşit fon var? Onu da bir sonraki bölümde anlatalım. | Soru işaretli dört daire, yasal not |
+| 0-3,8 | Herkes fon konuşuyor. Ama fon tam olarak ne? | Açık zeminde dağınık küreler |
+| 4-10,3 | Diyelim ki bir miktar paranız var ve yatırım yapmak istiyorsunuz. Sizin gibi birçok kişi daha var. | Gold küre düşer, kamera açılır, diğerleri görünür |
+| 10,5-15,4 | Herkesin parası tek bir havuzda toplanıyor. İşte bu havuza yatırım fonu deniyor. | Küreler gold çerçeveli kaidede birleşir |
+| 15,6-20,9 | Havuzu portföy yöneticileri yönetiyor. Siz de koyduğunuz para oranında pay sahibi oluyorsunuz. | Kamera döner, "Sizin payınız" işaretlenir |
+| 21,1-26 | Havuzun değeri artarsa payınızın değeri de artar. Düşerse, o da düşer. | Kaide yükselir, sonra başlangıcın altına iner |
+| 26,2-29,9 | Peki bu para nereye yatırılıyor? İşte o, fonun çeşidine göre değişiyor. | Havuz dört ayrı içeriğe dönüşür |
+| 30,1-33 | Fon çeşitlerini de bir sonraki videoda anlatalım. | Dört çeşit, yasal not |
+
+Uyum ön kontrolü (metin): GEÇTİ.
 
 ## Bölüm 2: Fon çeşitleri (36 sn, sessiz taslak: cikti/bolum2.mp4)
 | Süre | Seslendirme | Görüntü |
