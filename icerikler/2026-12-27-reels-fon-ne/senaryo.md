@@ -5,16 +5,18 @@
 **Serinin imzası:** Fon bölümleri "Herkes ... konuşuyor. Ama ... ne?" kalıbıyla açılır, her bölüm aynı dairenin içini açar ve sıradaki bölümü söyleyerek kapanır.
 **Ses:** Sakin, sohbet eder gibi; saniyede en çok 2,5 kelime. Müzik çok geride, ritimsiz.
 
-## Bölüm 1: Fon tam olarak ne? (33 sn) — metin kullanıcı onaylı, değiştirilmez
-| Süre | Seslendirme | Görüntü (3B film, `film/sahne1.py`) |
+## Bölüm 1: Fon tam olarak ne? (36 sn, `kinetik/bolum1.html`): metin kullanıcı onaylı, değiştirilmez
+Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZoQLV). İri sıkı başlık, bulanıktan netleşen kelimeler, eğik gelen beyaz kartlar, kontur rakam, kart yelpazesi, daire geçişli final. Düz daireli ilk taslak ve 3B küre filmi beğenilmedi.
+
+| Süre | Seslendirme | Görüntü |
 |---|---|---|
-| 0-3,8 | Herkes fon konuşuyor. Ama fon tam olarak ne? | Açık zeminde dağınık küreler |
-| 4-10,3 | Diyelim ki bir miktar paranız var ve yatırım yapmak istiyorsunuz. Sizin gibi birçok kişi daha var. | Gold küre düşer, kamera açılır, diğerleri görünür |
-| 10,5-15,4 | Herkesin parası tek bir havuzda toplanıyor. İşte bu havuza yatırım fonu deniyor. | Küreler gold çerçeveli kaidede birleşir |
-| 15,6-20,9 | Havuzu portföy yöneticileri yönetiyor. Siz de koyduğunuz para oranında pay sahibi oluyorsunuz. | Kamera döner, "Sizin payınız" işaretlenir |
-| 21,1-26 | Havuzun değeri artarsa payınızın değeri de artar. Düşerse, o da düşer. | Kaide yükselir, sonra başlangıcın altına iner |
-| 26,2-29,9 | Peki bu para nereye yatırılıyor? İşte o, fonun çeşidine göre değişiyor. | Havuz dört ayrı içeriğe dönüşür |
-| 30,1-33 | Fon çeşitlerini de bir sonraki videoda anlatalım. | Dört çeşit, yasal not |
+| 0-5,3 | Herkes fon konuşuyor. Ama fon tam olarak ne? | Akan "Fon ne?" kartları, dev "ne?" |
+| 5,5-11,3 | Diyelim ki bir miktar paranız var ve yatırım yapmak istiyorsunuz. Sizin gibi birçok kişi daha var. | Para kartı, yazılan cümle, çoğalan kişiler |
+| 11,4-16,6 | Herkesin parası tek bir havuzda toplanıyor. İşte bu havuza yatırım fonu deniyor. | Paralar daireye dolar |
+| 16,7-22 | Havuzu portföy yöneticileri yönetiyor. Siz de koyduğunuz para oranında pay sahibi oluyorsunuz. | Yönetenler ve pay kartı |
+| 22,1-27 | Havuzun değeri artarsa payınızın değeri de artar. Düşerse, o da düşer. | İki çubuk birlikte artar, eşit sürede başlangıcın altına iner |
+| 27,1-31,4 | Peki bu para nereye yatırılıyor? İşte o, fonun çeşidine göre değişiyor. | Dört kartlık yelpaze |
+| 31,5-36 | Fon çeşitlerini de bir sonraki videoda anlatalım. | Logo, yasal not |
 
 Uyum ön kontrolü (metin): GEÇTİ.
 
