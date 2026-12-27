@@ -40,3 +40,6 @@ YouTube görüntülemeleri; reklam payı bilinmiyor. Instagram profilleri giriş
 - Beğeni oranı en yüksek fon içerikleri: Fiba "Teknoloji ve Yapay Zekâya Yatırım" (156/2.900), "Yurt Dışı Temasında Hangi Fonlara Yatırım Yapılmalı?" (288/9.000). Ortak yan: konuşan uzman ve yatırımcının sorduğu soru.
 - Sektörde baskın biçim: gerçek kişi, altyazı, basit ekran grafiği (İş, Yapı Kredi, Deniz, Fiba). Ahlatcı'nın bakılan üç son dönem videosunda insan yok.
 - Mevcut seri: **Finansın İçinden** (1. bölüm valör, 3. bölüm arbitraj). Yeni kavram serisi açmak yerine bu seri sürdürülür.
+
+## Asıl beklenti (kullanıcı, 27.12.2026)
+"Herkes aynı şeyi paylaşıyor." Rakip uyarlaması istenmiyor. Strateji metni, fikir listesi, fon yöneticisi serisi ve aylık fon dağılımı da reddedildi. Aranan: sektörde kimsenin paylaşmadığı içerik. İlk deneme: "Altın fonumuz size göre olmayabilir" (yanıt bekleniyor).
