@@ -22,7 +22,7 @@ Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZ
 Uyum ön kontrolü (metin): GEÇTİ. Görüntü: DÜZELT, fon çeşidi kartları eşitlendi ve ok sağa çevrildi; düzeltilen kare ikinci kez uyum editörüne gösterilmedi.
 
 ## Bölüm 2: Fon çeşitleri (yaklaşık 54 sn, `kinetik/bolum2.html`)
-**Durum:** Sessiz taslak hazır, süreler tahminî. Seslendirme bekliyor (ElevenLabs aylık kredisi doldu; 16.01.2027de yenilenir). Ses gelince kelime başlangıçları JSON olarak `python3 kinetik/zaman2.py kelimeler.json` ile verilir; sahneler, altyazı ve geçiş sesleri kendiliğinden yeniden zamanlanır.
+**Durum:** Sessiz taslak hazır, süreler tahminî. Görsel dil kullanıcı onaylı (28.12.2026): telefon listesiyle açılış, her tür için hacimli görsel (`kinetik/gorsel/altin.py`, `sahneler.py`). Altın külçe yığını, kullanıcı isteğiyle marka kılavuzuna istisnadır. Seslendirme bekliyor (ElevenLabs aylık kredisi doldu; 16.01.2027de yenilenir). Ses gelince kelime başlangıçları JSON olarak `python3 kinetik/zaman2.py kelimeler.json` ile verilir; sahneler, altyazı ve geçiş sesleri kendiliğinden yeniden zamanlanır.
 **Dayanak:** III-52.1 md. 6/1 (10 şemsiye fon türü), md. 1/2 (kapsam dışı fonlar). "Hisse senedi yoğun fon" ayrı tür değil, niteliktir (md. 6/2).
 
 **Metin kullanıcı onaylı (28.12.2026), değiştirilmez:**
