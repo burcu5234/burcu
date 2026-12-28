@@ -1,0 +1,7 @@
+// node kare.js foto t1,t2,...  |  node kare.js video
+const{chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs');const{SURE}=require('./zaman.js');const FPS=30,OUT=process.env.OUT||'.';
+(async()=>{const br=await chromium.launch({args:['--allow-file-access-from-files']});const ac=async()=>{const p=await br.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('HATA',e.message));await p.goto('file://'+__dirname+'/sahne.html');await p.evaluate(()=>hazir);return p};
+const al=async(p,t,q=.93)=>Buffer.from((await p.evaluate(([t,q])=>{render(t);return cv.toDataURL('image/jpeg',q)},[t,q])).split(',')[1],'base64');
+if(process.argv[2]=='foto'){const p=await ac();for(const t of process.argv[3].split(','))fs.writeFileSync(`${OUT}/k_${(+t).toFixed(2).padStart(5,'0')}.jpg`,await al(p,+t))}
+else{const N=Math.round(SURE*FPS),n=4,ps=[];for(let w=0;w<n;w++)ps.push((async()=>{const p=await ac(),b=Math.floor(N*w/n),e=Math.floor(N*(w+1)/n);const f=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-r',FPS,'-i','-','-c:v','libx264','-preset','medium','-crf','15','-pix_fmt','yuv420p','-threads','1',`${OUT}/p${w}.mp4`],{stdio:['pipe','inherit','inherit']});for(let i=b;i<e;i++){if(!f.stdin.write(await al(p,i/FPS,.95)))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end();await new Promise(r=>f.on('close',r))})());await Promise.all(ps)}
+await br.close()})();

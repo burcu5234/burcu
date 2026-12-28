@@ -1,0 +1,9 @@
+// anlatım zaman çizelgesi: kelime|başlangıç (sn). EK: anlatıma eklenen sessizlikler [an, süre]
+const EK=[[6.9,.35],[37.5,.8],[45.25,.9],[50.78,.5],[55.75,.45]];
+const m=t=>EK.reduce((s,[a,d])=>s+(t>=a?d:0),t);
+const SES=57.17, SURE=62.8;
+const KELIME=`Bu|0 dalgıç,|.197 batık|1.196 bir|1.591 gemide|1.811 cenaze|2.194 arıyor.|2.752 Birazdan|4.122 biri|4.737 elini|5.573 tutacak.|5.956 Mayıs|7.163 2013,|7.523 Nijerya|8.696 açıkları.|9.218 On|10.344 iki|10.565 kişilik|10.762 bir|11.226 römorkör|11.877 alabora|12.794 oluyor.|13.293 Geminin|14.257 aşçısı|14.768 Harrison|15.929 Okene|16.486 karanlıkta|16.846 savruluyor.|17.438 Gemi|18.703 otuz|19.748 metre|20.259 derine|20.619 iniyor.|20.99 Ama|22.059 bir|22.43 köşede|22.709 hava|23.127 kalmış.|23.382 Yüksekliği|24.439 bir|25.623 metreden|25.936 biraz|26.517 fazla.|26.958 Yanında|28.014 sadece|28.479 biraz|28.99 kola|29.361 var.|29.663 Aldığı|30.441 her|31.056 nefes,|31.416 kalan|32.438 havayı|32.879 bozuyor.|33.262 Bir|34.446 gün|34.76 geçiyor.|35.12 İki|36.141 gün|36.432 geçiyor.|36.641 Sonra|37.697 karanlıkta|38.185 bir|38.835 ışık.|39.032 İlk|39.996 dalgıca|40.333 uzanıyor,|40.902 yetişemiyor.|41.946 İkincisi|43.374 elini|44.048 tutuyor.|44.396 Yaklaşık|45.418 altmış|46.103 saat|46.509 sonra|46.811 kurtuluyor.|47.136 On|48.425 bir|48.657 arkadaşı|48.878 ise|49.388 kurtulamadı.|49.644 Denize|50.944 bir|51.443 daha|51.699 dönmeyeceğine|51.943 yemin|52.79 etti.|53.208 İki|54.125 yıl|54.427 sonra|54.613 döndü.|55.008 Dalgıç|55.913 olarak.|56.401`.split(' ').map(s=>{const[w,t]=s.split('|');return{w,t:m(+t)}});
+const OBEK=[];{let g=[];KELIME.forEach((k,i)=>{g.push(k);const n=KELIME[i+1],L=g.reduce((s,x)=>s+x.w.length+1,0);
+ if(!n||/[.,]$/.test(k.w)||L+n.w.length>19){OBEK.push({k:g,a:g[0].t,b:0});g=[]}});
+ OBEK.forEach((o,i)=>{const n=OBEK[i+1],son=o.k.at(-1);o.b=Math.min(n?n.a:1e9,son.t+(/\.$/.test(son.w)?1.0:.9))})}
+if(typeof module!=='undefined')module.exports={m,EK,SES,SURE,KELIME,OBEK};
