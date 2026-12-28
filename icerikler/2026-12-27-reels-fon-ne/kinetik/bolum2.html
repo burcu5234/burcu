@@ -22,12 +22,13 @@ body *{box-sizing:border-box}.m{position:absolute;visibility:hidden;transform-or
 .et2{font-weight:600;font-size:38px;letter-spacing:-.02em}.nt{position:absolute;left:0;width:860px;text-align:center;bottom:28px;font-size:26px;color:#7A6B5E}
 .kt{background:#FAF6F0;border-radius:26px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:40px;letter-spacing:-.02em}
 .dg{background:linear-gradient(145deg,#D3AC6C,#A97A38);color:#fff}.dk{background:#2B1A12;color:#fff}
-.mn{width:300px;height:204px;border-radius:26px;background:#fff;box-shadow:var(--s);padding:22px 26px;font-weight:700;font-size:33px;line-height:1.12;letter-spacing:-.03em}.mn i{display:block;font-style:normal;font-weight:600;font-size:25px;color:#A17634;letter-spacing:0;margin-bottom:8px}
+.mn{width:300px;height:204px;border-radius:26px;background:#fff;box-shadow:var(--s);padding:22px 26px;font-weight:700;font-size:33px;line-height:1.12;letter-spacing:-.03em}.mn s{display:block;text-decoration:none;font-weight:500;font-size:29px;letter-spacing:-.01em;color:#7A6B5E;margin-top:12px}.mn i{display:block;font-style:normal;font-weight:600;font-size:25px;color:#A17634;letter-spacing:0;margin-bottom:8px}
 #np{right:84px;top:270px;display:flex;gap:7px}#np b{width:10px;height:10px;border-radius:10px;background:#D8CDBF}
 </style><body>
 <div id="fon"><i style="width:1500px;height:1500px;left:-420px;top:80px"></i><i style="width:900px;height:900px;left:520px;top:1080px"></i><i id="isik"></i></div>
-<div class="m gr" id="a1" style="left:0;width:1080px;text-align:center;top:420px;font-size:80px">Fonun ne olduğunu</div><div class="m b" id="a2" style="left:0;width:1080px;text-align:center;top:530px;font-size:180px">öğrendik<span class="v">.</span></div>
-<div class="m gr" id="b1" style="left:0;width:1080px;text-align:center;top:420px;font-size:92px">Peki</div><div class="m b" id="b2" style="left:0;width:1080px;text-align:center;top:530px;font-size:290px">hangi</div><div class="m b" id="b3" style="left:0;width:1080px;text-align:center;top:850px;font-size:138px">çeşitleri var<span class="v">?</span></div>
+<div class="m b" id="a1" style="left:0;width:1080px;text-align:center;top:250px;font-size:104px">Hepsi fon<span class="v">.</span></div><div class="m b" id="a2" style="left:0;width:1080px;text-align:center;top:250px;font-size:104px">İçleri aynı değil<span class="v">.</span></div><div id="on"></div>
+<div class="m" id="a3" style="left:390px;top:520px;width:300px;height:220px"><svg width="300" height="220" viewBox="0 0 30 22" fill="#B08341" stroke="#B08341" stroke-width="1.600" stroke-linejoin="round"><path d="M14 3v16L3 11zM27 3v16L16 11z"/></svg></div><div class="m b" id="a4" style="left:0;width:1080px;text-align:center;top:790px;font-size:158px">Baştan</div><div class="m b" id="a5" style="left:0;width:1080px;text-align:center;top:950px;font-size:158px">alalım<span class="v">.</span></div>
+<div class="m" id="b1" style="left:84px;top:380px;background:#fff;border-radius:46px 46px 46px 12px;box-shadow:var(--s);padding:34px 54px;font-weight:600;font-size:68px;letter-spacing:-.03em">Fon aldım.</div><div class="m b" id="b2" style="left:0;width:1080px;text-align:center;top:610px;font-size:280px">Hangi</div><div class="m b" id="b3" style="left:0;width:1080px;text-align:center;top:955px;font-size:330px">fon<span class="v">?</span></div>
 <div id="bas"></div><div class="m" id="np"></div><div id="kartlar"></div><div id="cikart"></div><div id="izg"></div>
 <div class="m gr" id="y1" style="left:0;width:1080px;text-align:center;top:270px;font-size:80px">Çeşidi değişince</div><div class="m b" id="y2" style="left:0;width:1080px;text-align:center;top:366px;font-size:150px">içi de değişir<span class="v">.</span></div>
 <div class="m" id="y3" style="left:220px;top:650px;width:640px;height:640px;border-radius:50%;background:#fff;border:22px solid #B08341;box-shadow:var(--s)"></div><div id="ic"></div>
@@ -70,12 +71,17 @@ const m8=kt(7,130,80,600,390,`<div style="text-align:center">${svg(190,'<circle 
 const cs=(m,x,y,s='')=>ek('#cikart','cik',`left:${x}px;top:${y}px;background:var(--g);color:#fff;font-size:54px;${s}`,m);
 const s4=cs('Altın fonu',660,462),s6=cs('Faize dayalı araç yok',400,456);
 const IZ=TUR.map((m,i)=>ek('#izg','mn',`left:${i%2?550:70}px;top:${385+(i>>1)*222}px;width:460px;font-size:40px`,`<i>${i+1}</i>${m}`));
+const ICI=['Vadesi yakın araçlar','Tahvil, bono','Şirket hisseleri','Altın, gümüş','Başka fonlar','Faize dayalı araç yok','Dağılımı değişebilir','Nitelikli yatırımcıya'];
+const IA=TUR.map((m,i)=>ek('#on','mn',`left:${i%2?550:70}px;top:${385+(i>>1)*222}px;width:460px;font-size:40px`,`<i>${i+1}</i>${m}<s>${ICI[i]}</s>`));
 const IC=['Tahvil','Hisse','Altın','Gümüş','Fon'].map(m=>ek('#ic','b','left:220px;width:640px;text-align:center;top:885px;font-size:150px',m));
 const g4=ek('#izg','hap','left:120px;width:840px;text-align:center;top:1310px;padding:20px 0;font-size:42px','Değeri artabilir de düşebilir de');
 altSes(ALTYAZI,SON);
 window.ciz=t=>{altCiz(t);$('#isik').style.transform=`translate(${-260+Math.sin(t*.5)*90}px,${120+Math.cos(t*.42)*120}px)`;
- koy($('#a1'),t+.5,0,Z.kac+.4);koy($('#a2'),t,.55,Z.kac-.1,{dy:110,b:34});
- koy($('#b1'),t,Z.kac,Z.t1-.12);koy($('#b2'),t,Z.kac+.25,Z.t1-.12,{dy:120,b:36,olc:1+.03*(t-Z.kac)});koy($('#b3'),t,Z.kac+.55,Z.t1-.12,{dy:90,b:28});
+ // Açılış: videonun içinden dolu sahne, sonra geri sarma
+ const g0=Z.bas-.1;koy($('#a1'),t+1,0,Z.ama+.85,{cs:.15});koy($('#a2'),t,Z.ama,g0);
+ IA.forEach((e,i)=>{const w=ar(t,g0+(7-i)*.03,.3,gir);koy(e,t+1.2,.0+i*.08,g0+1.2+(7-i)*.03,{dy:300,b:6,gs:.6,cy:0,y:700*w,x:(i%2?1:-1)*60*w,olc:1+.012*t});const q=e.querySelector('s'),k=ar(t,Z.ama+.1+i*.06,.35);q.style.opacity=k;q.style.transform=`translateX(${(1-k)*-24}px)`});
+ const e0=Z.biri-.1;koy($('#a3'),t,Z.bas,e0,{dx:260,dy:0,b:18,x:-14*Math.abs(Math.sin((t-Z.bas)*9))});koy($('#a4'),t,Z.bas+.1,e0,{dx:160,dy:0,b:26});koy($('#a5'),t,Z.bas+.25,e0,{dx:160,dy:0,b:26});
+ const o=Z.t1-.12;koy($('#b1'),t,Z.biri+.1,o,{dy:60,s:.4,r:-8,b:8,gs:.45});koy($('#b2'),t,Z.hangi,o,{dy:120,b:36});koy($('#b3'),t,Z.hangi+.2,o,{dy:120,b:36});
  koy($('#np'),t,Z.t1,Z.yani-.12,{dy:-30,b:8,cy:0});$$('#np b').forEach((n,i)=>{const k=ar(t,T[i].g,.4);n.style.background=k?'#B08341':'#D8CDBF';n.style.width=l(10,30,k*(1-(i<7?ar(t,T[i+1].g,.4):0)))+'px'});
  T.forEach((s,i)=>{const y=i%2?1:-1;koy(s.e,t,s.g,s.c,{dy:-30,b:8,cy:0,cs:.12});koy(s.b,t,s.g+.05,s.c,{dy:46});koy(s.n,t,s.g+.1,s.c,{dx:220,dy:0,b:0,gs:.9,ty:cik});
   const f=i<8?ar(t,s.c,.28,gir):0;koy(s.k,t,s.g+.08,s.c,{dx:-y*300,dy:120,r:-y*9,b:16,gs:.65,cy:0,x:y*-160*f,olc:1-.12*f})});

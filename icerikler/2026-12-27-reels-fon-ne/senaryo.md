@@ -21,11 +21,12 @@ Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZ
 
 Uyum ön kontrolü (metin): GEÇTİ. Görüntü: DÜZELT, fon çeşidi kartları eşitlendi ve ok sağa çevrildi; düzeltilen kare ikinci kez uyum editörüne gösterilmedi.
 
-## Bölüm 2: Fon çeşitleri (yaklaşık 47 sn, `kinetik/bolum2.html`)
+## Bölüm 2: Fon çeşitleri (yaklaşık 51 sn, `kinetik/bolum2.html`)
 **Durum:** Sessiz taslak hazır, süreler tahminî. Seslendirme bekliyor (ElevenLabs kredisi bitti, 27.12.2026). Ses gelince kelime başlangıçları JSON olarak `python3 kinetik/zaman2.py kelimeler.json` ile verilir; sahneler, altyazı ve geçiş sesleri kendiliğinden yeniden zamanlanır.
 **Dayanak:** III-52.1 md. 6/1 (10 şemsiye fon türü), md. 1/2 (kapsam dışı fonlar). "Hisse senedi yoğun fon" ayrı tür değil, niteliktir (md. 6/2).
 
-Fonun ne olduğunu öğrendik. Peki hangi çeşitleri var?
+*(Açılış, videonun içinden: 8 fon kartı bir arada)* Bunların hepsi fon. Ama içleri aynı değil.
+*(Geri sarma)* Baştan alalım. Biri "fon aldım" dediğinde ilk soru şu: Hangi fon?
 1. Para piyasası fonu, vadesinin dolmasına az kalmış araçlara yatırır.
 2. Borçlanma araçları fonu, ağırlıkla tahvil ve bono gibi araçlara.
 3. Hisse senedi fonu, ağırlıkla şirketlerin hisselerine.
