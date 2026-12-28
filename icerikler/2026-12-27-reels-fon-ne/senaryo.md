@@ -21,23 +21,22 @@ Tarz: kullanıcının verdiği referans (@riwayaat_marketingagency, reel DgE5ONZ
 
 Uyum ön kontrolü (metin): GEÇTİ. Görüntü: DÜZELT, fon çeşidi kartları eşitlendi ve ok sağa çevrildi; düzeltilen kare ikinci kez uyum editörüne gösterilmedi.
 
-## Bölüm 2: Fon çeşitleri (yaklaşık 51 sn, `kinetik/bolum2.html`)
-**Durum:** Sessiz taslak hazır, süreler tahminî. Seslendirme bekliyor (ElevenLabs kredisi bitti, 27.12.2026). Ses gelince kelime başlangıçları JSON olarak `python3 kinetik/zaman2.py kelimeler.json` ile verilir; sahneler, altyazı ve geçiş sesleri kendiliğinden yeniden zamanlanır.
+## Bölüm 2: Fon çeşitleri (yaklaşık 54 sn, `kinetik/bolum2.html`)
+**Durum:** Sessiz taslak hazır, süreler tahminî. Seslendirme bekliyor (ElevenLabs aylık kredisi doldu; 16.01.2027de yenilenir). Ses gelince kelime başlangıçları JSON olarak `python3 kinetik/zaman2.py kelimeler.json` ile verilir; sahneler, altyazı ve geçiş sesleri kendiliğinden yeniden zamanlanır.
 **Dayanak:** III-52.1 md. 6/1 (10 şemsiye fon türü), md. 1/2 (kapsam dışı fonlar). "Hisse senedi yoğun fon" ayrı tür değil, niteliktir (md. 6/2).
 
-*(Açılış, videonun içinden: 8 fon kartı bir arada)* Bunların hepsi fon. Ama içleri aynı değil.
-*(Geri sarma)* Baştan alalım. Biri "fon aldım" dediğinde ilk soru şu: Hangi fon?
-1. Para piyasası fonu, vadesinin dolmasına az kalmış araçlara yatırır.
-2. Borçlanma araçları fonu, ağırlıkla tahvil ve bono gibi araçlara.
-3. Hisse senedi fonu, ağırlıkla şirketlerin hisselerine.
-4. Kıymetli madenler fonu, ağırlıkla altın ve gümüş gibi madenlere. Altın fonu buna bir örnek.
-5. Fon sepeti fonu, ağırlıkla başka fonlara.
-6. Katılım fonunda faize dayalı araç bulunmaz.
-7. Değişken fon, bu kalıplardan birine girmez. Dağılımı değişebilir.
-8. Serbest fon, yalnızca nitelikli yatırımcılara satılır.
+**Metin kullanıcı onaylı (28.12.2026), değiştirilmez:**
 
-Yani fonun çeşidi değişince, havuzun içi de değişiyor. Riski de. Değeri artabilir de düşebilir de.
-Peki para piyasası fonunun içinde ne var? Onu da bir sonraki videoda anlatalım.
+Altın fonu, hisse senedi fonu, katılım fonu... Hepsi fon ama hepsi aynı değil.
+Aralarındaki fark, çoğunlukla içinde ne olduğu.
+Ağırlıkla altın yer alıyorsa, altın fonu.
+Şirketlerin hisseleri yer alıyorsa, hisse senedi fonu.
+Tahvil ve bono gibi araçlar yer alıyorsa, borçlanma araçları fonu.
+Vadesine kısa süre kalmış mevduat, bono gibi araçlar yer alıyorsa, para piyasası fonu.
+Faize dayalı araçlara yer verilmiyorsa, katılım fonu. Altın katılım fonu da bunlardan biri.
+Farklı fonları bir araya getiriyorsa fon sepeti, bu türlerin dışında kalıyorsa değişken fon. Serbest fonlar ise yalnızca nitelikli yatırımcılara yönelik.
+Yani bir fonun adı, çoğu zaman içinde ne olduğunu da anlatıyor. İçindekiler değiştikçe riski de değişiyor.
+Bu yüzden fonları ayrı ayrı ele almak istedik. Bir sonraki videoda para piyasası fonlarıyla başlıyoruz.
 
 Ekran notu (8'li tabloda): "Tebliğde garantili ve koruma amaçlı fonlar da yer alır." Kullanıcı isteğiyle bu iki tür ile ayrı kurallı fonların (borsa yatırım, gayrimenkul, girişim sermayesi) sahneleri çıkarıldı.
 
@@ -69,7 +68,7 @@ Yani katılım tek bir fon değil, bir ilke. Para piyasası fonunun da altın fo
 Değeri, içinde ne olduğuna göre artar veya azalır.
 Sırada hangi fon olsun? Yorumlara yazın.
 
-Her bölümde kapanıştan önceki sahnenin en altında: "Yatırım tavsiyesi değildir." Kapanış: düz zeminde yalnızca logo. Değer düşebilir bilgisi her bölümün anlatımında mutlaka geçer.
+Her bölümde kapanıştan önceki sahnenin en altında: "Yatırım tavsiyesi değildir." Kapanış: düz zeminde yalnızca logo. Değerin değişebileceği veya riskin farklı olduğu bilgisi her bölümün anlatımında geçer.
 
 ## Açıklama metni (Bölüm 1)
 Bir arkadaşınız "fon aldım" dediğinde başınızı sallayıp geçtiyseniz bu seri sizin için.

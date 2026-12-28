@@ -9,7 +9,7 @@ Onaylı örnek: `icerikler/2026-12-27-reels-fon-ne/kinetik/bolum1.html`. Yeni b�
 
 ## Değişmez kurallar
 - **Kapanış: düz zeminde yalnızca logo, hareketsiz.** Tek renk #2B1A12, `marka/logo/koyu-zemin.png` ortada. Desen, ışık, logo animasyonu, başlık, "Takip edin" yok. 0,3 sn yumuşak geçişle gelir.
-- "Yatırım tavsiyesi değildir." kapanıştan önceki sahnenin en altında (y=1550, 38 px), altyazının altında, en az 2,5 sn görünür. O sahnenin ortasında yalnızca büyük başlık ve "bir sonraki videoda" bulunur. Fonun değerinin düşebileceği anlatımda mutlaka geçer.
+- "Yatırım tavsiyesi değildir." kapanıştan önceki sahnenin en altında (y=1550, 38 px), altyazının altında, en az 2,5 sn görünür. O sahnenin ortasında yalnızca büyük başlık ve "bir sonraki videoda" bulunur. Risk bilgisi anlatımda geçer; değer veya getiri anlatılan bölümlerde düşebileceği de söylenir.
 - Kullanıcının onayladığı metin aynen seslendirilir ve altyazıda aynen akar.
 - Fon veya seçenek kartları eş renk ve eş vurgulu olur; birini öne çıkarmak öneri sayılır.
 - Değer sahnesinde artış ve düşüş eşit sürede, düşüş başlangıcın altına iner. Yükselen ok, para yığını yok. Oran çağrıştıran çizimde "Temsilî gösterimdir."
