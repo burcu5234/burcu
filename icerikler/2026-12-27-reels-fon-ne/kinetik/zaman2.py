@@ -30,8 +30,9 @@ for ad,p in P:
     k+=n
 kap=round(son+.9,2);z['kap']=kap;sure=round(kap+2.4,2)
 open('zaman2.js','w').write('// zaman2.py üretir, elle değiştirme\nconst SURE=%s,SON=%s,Z=%s,ALTYAZI=%s;\n'%(sure,round(son+.1,2),json.dumps(z),json.dumps(A,ensure_ascii=False)))
-E=[['vus',max(0,z[k]-.12),.42,0,0] for k in['hepsi','fark','yani','ayri','sonraki']+['t%d'%i for i in range(1,9)]]
-E+=[['kalin',z[k]+.03,.38,0,.45] for k in('giris','g2','g3','degil')]+[['can',z['degil']+.3,.12,0,660]]
-E+=[['pop',z['n%d'%i]+.05,.28,0,500+i*25] for i in range(1,8)]+[['pop',z[k]+.05,.26,0,f] for k,f in(('ak',640),('nitelik',520),('risk',440))]
-E+=[['pop',z['fark']+.6+i*.42,.2,0,440+i*50] for i in range(4)]+[['tik',z['yani']+.05+i*.05,.2,(i%5-2)*.15,0] for i in range(8)]+[['tik',z['adi']+.1+i*.06,.2,(i%2-.5)*.4,0] for i in range(8)]+[['kalin',kap+.05,.5,0,.7],['can',kap+.2,.14,0,660]]
+E=[['kalin',.02,.4,0,.45],['vus',z['g2']-.1,.45,0,0],['pop',z['g2']+.1,.25,.2,560],['vus',z['g3']-.1,.45,0,0],['pop',z['g3']+.1,.25,-.2,620],['vus',z['hepsi']-.12,.6,0,.7],['kalin',z['degil'],.35,0,.4]]
+E+=[['tik',z['degil']+.3+i*.075,.24,(i%2-.5)*.3,0] for i in range(8)]+[['pop',z['fark']+.1,.25,0,500],['vus',z['icinde']-.05,.6,0,.6],['can',z['icinde']+.5,.1,0,660],['vus',z['t1']-.05,.4,0,.35],['kalin',z['t1']+.36,.75,0,.6],['pop',z['t1']+1,.26,.3,520]]
+E+=[['vus',z['t%d'%i]-.14,.5,0,0] for i in range(2,9)]+[['kalin',z['t%d'%i]+.28,.3,0,.4] for i in range(2,9)]+[['pop',z['n%d'%i]+.05,.28,0,500+i*25] for i in range(1,8)]
+E+=[['pop',z['arac']+.05+i*.32,.24,(i-1)*.3,480+i*60] for i in range(3)]+[['kalin',z['ak']+.1,.5,0,.5],['pop',z['ak']+.12,.26,0,640],['pop',z['nitelik']+.05,.24,0,520],['pop',z['risk']+.05,.26,0,440],['vus',z['yani']-.12,.45,0,0],['vus',z['ayri']-.12,.5,0,0],['vus',z['sonraki']-.05,.6,0,.7],['pop',z['pp']+.1,.28,0,600]]
+E+=[['tik',z['yani']+.05+i*.05,.2,(i%5-2)*.15,0] for i in range(8)]+[['tik',z['adi']+.1+i*.06,.2,(i%2-.5)*.4,0] for i in range(8)]+[['kalin',kap+.05,.5,0,.7],['can',kap+.2,.14,0,660]]
 json.dump(E,open('olaylar2.json','w'));print('sure',sure,'kelime',len(W))
