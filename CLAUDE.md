@@ -14,6 +14,7 @@ Aynı bilgiyi başka dosyaya kopyalama; bu dosyalara bağlan.
 - `/aylik-plan [ay]` → `takvim/YYYY-MM.md`
 - `/icerik [brief]` → `icerikler/YYYY-MM-DD-konu/`
 - `/kinetik-reels [metin veya konu]` → seslendirmeli, hareketli yazılı Reels (`cikti/*.mp4`)
+- `/seslendir [metin]` → ücretsiz Achernar sesiyle mp3 (yalnızca ses)
 - `/rapor [veri]` → `raporlar/YYYY-MM.md`
 
 ## Değişmez kurallar

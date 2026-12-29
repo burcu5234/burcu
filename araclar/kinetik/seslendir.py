@@ -3,6 +3,7 @@
 
 Kullanım: python3 seslendir.py metin.txt ses.mp3 [SES=Achernar] [HIZ=1.06]
 Çıkış kodu 0: okunan metin aynı. 2: fark var ya da kontrol yapılamadı, dinlemeden kullanma.
+3: ücretsiz kota dolu. 4: anahtar yok ya da geçersiz. 1: diğer hatalar.
 Anahtar koda yazılmaz: ortamın Network secrets kaydından (x-goog-api-key) ya da GEMINI_API_KEY'den gelir.
 """
 import base64, difflib, json, os, re, subprocess, sys, tempfile, urllib.error, urllib.request
@@ -14,6 +15,12 @@ TARIF = ("Aşağıdaki metni doğal İstanbul Türkçesiyle, bir arkadaşına an
          "sakin ve sıcak oku. Reklam sesi yapma, acele etme:\n\n")
 
 
+class Hata(Exception):
+    def __init__(self, kod, mesaj):
+        super().__init__(mesaj)
+        self.kod = kod
+
+
 def iste(model, govde, sure):
     r = urllib.request.Request(KOK + model + ":generateContent", json.dumps(govde).encode(), {
         "Content-Type": "application/json",
@@ -22,7 +29,7 @@ def iste(model, govde, sure):
         with urllib.request.urlopen(r, timeout=sure) as y:
             return json.load(y)["candidates"][0]["content"]["parts"]
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"{model}: HTTP {e.code} {e.read().decode()[:300]}")
+        raise Hata(e.code, f"{model}: HTTP {e.code} {e.read().decode()[:300]}")
 
 
 def kelimeler(s):
@@ -64,4 +71,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Hata as e:
+        print(e)
+        anahtar = e.kod in (401, 403) or "API key" in str(e)
+        sys.exit(3 if e.kod == 429 else 4 if anahtar else 1)
