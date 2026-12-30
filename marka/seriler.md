@@ -21,6 +21,7 @@ Yayımlanan her içerikten sonra bu dosyaya tarih, konu ve serisiyle bir satır 
 | 27.12.2026 | Nitelikli yatırımcı sınırı 10 → 50 milyon TL | Gündem açıklaması | Instagram'da paylaşılması önerilmedi (dar kitle, hassas dönem); uyum onayıyla BS1 yatırımcısına doğrudan veya LinkedIn |
 | 27.12.2026 | Fon tam olarak ne? (para piyasası, altın, katılım) | Finansın İçinden | Kullanıcı yönü beğendi; Reels serisine dönüştürülüyor (`icerikler/2026-12-27-reels-fon-ne`) |
 | 30.12.2026 | 2026'da en çok hangisini söylediniz? | Yıl sonu etkileşim postu | Tasarlandı, kullanıcı ve uyum onayı bekliyor |
+| 30.12.2026 | Aynı altı cümle, her birine yanıt (7 kare) | Yıl sonu carousel'i | Tasarlandı, kullanıcı ve uyum onayı bekliyor; tek görselin yerine önerildi |
 
 ## Kullanıcı geri bildirimi
 - Pilot (Etiketi okumak): Renkler ve tasarım dili onaylandı, sonraki içeriklerde korunur. Konu beğenilmedi; fon adı veya unvan çözümleme konusu tekrar önerilmez.

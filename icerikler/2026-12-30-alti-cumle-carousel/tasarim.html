@@ -1,0 +1,51 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Altı cümle</title><link rel="stylesheet" href="../../sablonlar/marka.css"><style>
+.g{filter:drop-shadow(0 2px 2px rgba(0,0,0,.4)) drop-shadow(0 16px 18px rgba(0,0,0,.42))}
+.k{background:linear-gradient(165deg,#FBF7EF,#EDE4D5);color:var(--kahve)}
+.serit{display:inline-flex;align-items:center;gap:26px;height:108px;padding:0 50px 0 40px;font-size:37px;font-weight:600;letter-spacing:-.015em;white-space:nowrap}
+.serit b{font-size:58px;font-weight:700;color:var(--koyu-gold)}
+#kapak .baslik{margin-top:38px;font-size:86px;line-height:1.12;white-space:nowrap}
+#kapak .g{position:absolute}
+.ic .g.s{position:absolute;left:84px;top:212px;transform:rotate(-1.2deg);transform-origin:left}
+.ic .baslik{position:absolute;left:84px;right:84px;top:352px;font-size:68px;line-height:1.16;white-space:nowrap}
+.gor{position:absolute;left:84px;width:912px;top:572px;height:400px}
+.ic .govde{position:absolute;left:84px;right:84px;top:1012px;font-size:37px;line-height:1.45}
+.yasal{position:absolute;left:84px;bottom:70px}
+.et{font-size:32px;font-weight:600;line-height:1.25}
+.mut{color:var(--orta-kahve);font-weight:500}
+.abs{position:absolute}
+.satir{display:flex;align-items:center;justify-content:space-between;height:117px;border-bottom:2px solid rgba(129,99,55,.35);font-size:36px;font-weight:600}
+.satir:last-child{border:0}
+.kutu{display:flex;gap:8px}.kutu i{font-style:normal;width:52px;height:52px;border:2.5px solid var(--koyu-gold);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:28px}
+</style><body></body><script>
+let t=11;const r=()=>(t=(t*16807)%2147483647)/2147483647;
+// Yırtık kenar: seçilen kenarlarda düzensiz clip-path
+function yirt(k){const n=26,p=[],j=()=>(r()*7+3*Math.sin(r()*6)+3).toFixed(1);
+ const kn=(var_,f)=>{for(let i=0;i<=n;i++)p.push(f(i/n*100,var_?j():0))};
+ kn(k.includes('u'),(a,d)=>`${a}% ${d}px`);kn(k.includes('r'),(a,d)=>`calc(100% - ${d}px) ${a}%`);
+ kn(k.includes('d'),(a,d)=>`${100-a}% calc(100% - ${d}px)`);kn(k.includes('l'),(a,d)=>`${d}px ${100-a}%`);
+ return `clip-path:polygon(${p.join(',')})`}
+const kagit=(ic,kenar,st='',cls='',dis='')=>`<div class="g ${cls}" style="${dis}"><div class="k" style="${st};${yirt(kenar)}">${ic}</div></div>`;
+const serit=(n,s,cls='',dis='')=>`<div class="g ${cls}" style="${dis}"><div class="k serit" style="${yirt('lr')}"><b>${n}</b>“${s}”</div></div>`;
+const S=['Önümüzdeki ay birikime başlıyorum.','Altın biraz düşsün, öyle alacağım.','Keşke geçen sene başlasaydım.','Bu ay da beklenmedik masraflar çıktı.','Önce biraz araştırmam lazım.','2027 kesin benim yılım olacak.'];
+const ust=n=>`<div class="ust"><div class="logo"></div><div class="sayac">${n}/7</div></div>`,yasal='<p class="yasal">Yatırım tavsiyesi değildir.</p>';
+const yer=[[84,-1.1],[150,.8],[84,.5],[104,-.7],[210,1],[84,-.9]];
+
+const parca=(w,h,l,tp,k,ic='')=>kagit(ic,k,`width:${w}px;height:${h}px;display:flex;flex-direction:column;justify-content:flex-end;padding:30px 34px`,'abs',`left:${l}px;top:${tp}px`);
+const zarf=(l,y1,y2,rot)=>`<div class="g abs" style="left:${l}px;top:40px;transform:rotate(${rot}deg)"><svg width="430" height="310" viewBox="0 0 430 310" style="display:block"><defs><linearGradient id="z${l}" x2=".4" y2="1"><stop stop-color="#FBF7EF"/><stop offset="1" stop-color="#EADFCD"/></linearGradient></defs><rect width="430" height="310" rx="6" fill="url(#z${l})"/><path d="M0 6L195 142Q215 154 235 142L430 6V0H0Z" fill="#DDCFB8"/><path d="M0 6L195 142Q215 154 235 142L430 6" fill="none" stroke="#B9A584" stroke-width="2"/></svg><div class="abs et" style="left:34px;top:196px;color:var(--kahve)">${y1}<br><span class="mut">${y2}</span></div></div>`;
+let on2='';for(let i=0;i<12;i++)on2+=kagit('','ud','width:76px;height:156px','abs',`left:${400+(i%6)*88}px;top:${(i>5?172:0)+(r()*8-4)}px;transform:rotate(${(r()*5-2.5).toFixed(1)}deg)`);
+const G=[
+ parca(270,300,0,20,'r','<div class="et">Önce<br>birikim</div>').replace('class="k"','class="k" data-a').replace('width:270px','background:#C49C56;width:270px')+parca(596,300,316,20,'l','<div class="et">Sonra<br>harcamalar</div>'),
+ kagit('','ud','width:330px;height:328px','abs','left:0;top:0;transform:rotate(-1deg)')+on2+'<div class="abs et" style="left:0;top:352px">Tek seferde</div><div class="abs et" style="left:400px;top:352px">Parça parça</div>',
+ `<svg width="912" height="390" viewBox="0 0 912 390"><path d="M0 190C40 120 70 110 105 170S170 290 215 235 280 90 330 130 390 300 440 262 500 160 540 205" fill="none" stroke="#FAF3E9" stroke-width="7" stroke-linecap="round"/><path d="M540 20V330" stroke="#C49C56" stroke-width="3"/><circle cx="540" cy="205" r="15" fill="#C49C56"/><path d="M580 205H905" stroke="#FAF3E9" stroke-opacity=".5" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 26"/></svg><div class="abs et" style="left:0;top:350px">Geçen yıl</div><div class="abs et" style="left:492px;top:350px;color:var(--acik-gold)">Bugün</div><div class="abs et" style="right:0;top:350px">Henüz bilinmiyor</div>`,
+ zarf(6,'Beklenmedik','masraflar',-1.8)+zarf(474,'Birikim','hedefim için',1.4),
+ kagit(`<div class="satir">Risk değeri<span class="kutu">${[1,2,3,4,5,6,7].map(i=>`<i>${i}</i>`).join('')}</span></div><div class="satir">Alım satım esasları<span class="mut" style="font-size:30px">Param ne zaman gelir?</span></div><div class="satir">Ücret ve giderler<span class="mut" style="font-size:30px">Ne kadar kesiliyor?</span></div>`,'u','width:912px;height:380px;padding:16px 44px 10px','abs','left:0;top:6px'),
+ kagit(['Ne için biriktiriyorum?','Bu paraya ne zaman ihtiyacım olacak?','Değeri düşerse ne yapacağım?'].map((s,i)=>`<div style="height:${i<2?172:166}px;${i<2?'border-bottom:0':''}"><div style="font-size:37px;font-weight:600">${s}</div><div style="margin-top:62px;border-bottom:3px dotted #816337"></div></div>`).join(''),'u','width:912px;height:590px;padding:46px 48px 20px','abs','left:0;top:6px;transform:rotate(-.6deg)')];
+const B=[['Artanı değil,','ayırdığınızı biriktirin.','Ay sonunda ne kalacağı belli olmaz. Tutar küçük olsa da maaş günü ayrılırsa harcamalar kalan paraya göre planlanır.'],
+['En doğru günü','kimse önceden bilemez.','Alımı zamana bölmek, maliyeti tek bir günün fiyatına bağlamaz. Ancak daha iyi sonucu garanti etmez, zarar da edilebilir.'],
+['Geçen yılın fiyatı','bugünün planı değildir.','Geçmiş getiriler gelecek dönem getirilerini garanti etmez. Kararı hedefiniz, süreniz ve risk tercihiniz belirler.'],
+['Masraf yine çıkacak.','Ona da yer ayırın.','Bu para fonda duracaksa satış valörüne bakın: paranın hesabınıza kaç iş gününde geçeceğini gösterir. Son işlem saati de süreyi etkiler.'],
+['Haklısınız.','Önce şu üçüne bakın.','Üçü de fonun KAP’taki yatırımcı bilgi formunda yazar. Risk değeri 1 olan fonda da kayıp yaşanabilir.'],
+['O zaman planı da','yazılı olsun.','']];
+document.body.innerHTML=`<section class="kare" id="kapak">${ust(1)}<h1 class="baslik">2026’da en çok <em>hangisini söylediniz?</em></h1>${S.map((s,i)=>serit(i+1,s,'',`left:${yer[i][0]}px;top:${444+i*130}px;transform:rotate(${yer[i][1]}deg)`)).join('')}${yasal}</section>`+
+S.map((s,i)=>`<section class="kare ic">${ust(i+2)}${serit(i+1,s,'s')}<h2 class="baslik">${B[i][0]} <em>${B[i][1]}</em></h2><div class="gor">${G[i]}</div>${B[i][2]?`<p class="govde">${B[i][2]}</p>`:''}${yasal}</section>`).join('');
+</script></html>
