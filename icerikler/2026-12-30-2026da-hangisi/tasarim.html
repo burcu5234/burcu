@@ -5,8 +5,6 @@
 .ic{position:absolute;inset:38px 14px 0 26px}
 .tarih{display:flex;align-items:center;gap:16px;height:92px}
 .gun{font-size:104px;font-weight:700;line-height:92px;letter-spacing:-.03em;font-variant-numeric:lining-nums}
-.ay{font-size:28px;font-weight:600;line-height:1.25;color:var(--koyu-gold)}
-.ay span{display:block;font-size:24px;font-weight:400;color:var(--orta-kahve)}
 .soz{margin-top:21px;padding-top:21px;border-top:2px solid rgba(129,99,55,.38);font-size:35px;line-height:1.28;font-weight:600;letter-spacing:-.018em;margin-right:0;text-wrap:balance}
 .yasal{position:absolute;left:84px;bottom:70px}
 </style><body><section class="kare"><div class="ust"><div class="logo"></div></div>
@@ -15,15 +13,15 @@
 <p class="yasal">Yatırım tavsiyesi değildir.</p>
 </section><script>
 const Y=[
- [1,'Ocak','Perşembe','“Önümüzdeki ay birikime başlıyorum.”',-1.6,0],
- [2,'Mart','Pazartesi','“Altın biraz düşsün, öyle alacağım.”',1.1,8],
- [3,'Mayıs','Pazar','“Keşke geçen sene başlasaydım.”',-.7,-4],
- [4,'Temmuz','Cumartesi','“Bu ay da beklenmedik masraflar çıktı.”',1.3,2],
- [5,'Ekim','Pazartesi','“Önce biraz araştırmam lazım.”',-1.2,6],
- [6,'Aralık','Pazar','“2027 kesin<br>benim yılım<br>olacak.”',1.8,-2]];
+ [1,'“Önümüzdeki ay birikime başlıyorum.”',-1.6,0],
+ [2,'“Altın biraz düşsün, öyle alacağım.”',1.1,8],
+ [3,'“Keşke geçen sene başlasaydım.”',-.7,-4],
+ [4,'“Bu ay da beklenmedik masraflar çıktı.”',1.3,2],
+ [5,'“Önce biraz araştırmam lazım.”',-1.2,6],
+ [6,'“2027 kesin<br>benim yılım<br>olacak.”',1.8,-2]];
 let t=7;const r=()=>(t=(t*16807)%2147483647)/2147483647;
 const W=304,H=388;
-document.getElementById('takvim').innerHTML=Y.map(([g,a,d,s,aci,dy],i)=>{
+document.getElementById('takvim').innerHTML=Y.map(([g,s,aci,dy],i)=>{
   // yırtık üst kenar: yavaş dalga + küçük lif girintileri
   let ust=[],f=r()*6;for(let x=0;x<=W;x+=4)ust.push([x,9+4*Math.sin(x/38+f)+2*Math.sin(x/11+f*2)+r()*4]);
   const c=[0,34,0,0,30,62][i]; // kıvrık köşe
@@ -36,5 +34,5 @@ document.getElementById('takvim').innerHTML=Y.map(([g,a,d,s,aci,dy],i)=>{
 <linearGradient id="k${i}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF5EB"/><stop offset=".5" stop-color="#C9BAA2"/></linearGradient>
 <filter id="d${i}" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="${i+3}"/><feColorMatrix values="0 0 0 0 .33 0 0 0 0 .24 0 0 0 0 .16 0 0 0 .5 -.2"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
 <path d="${yol}" fill="url(#z${i})"/><path d="${yol}" filter="url(#d${i})" opacity=".3"/><path d="${lif}" fill="#fffdf8"/>${kivrim}</svg>
-<div class="ic"><div class="tarih"><div class="gun">${g}</div><div class="ay">${a}<span>${d}</span></div></div><p class="soz">${s}</p></div></div>`}).join('');
+<div class="ic"><div class="tarih"><div class="gun">${g}</div></div><p class="soz">${s}</p></div></div>`}).join('');
 </script></body></html>

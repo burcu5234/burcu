@@ -1,6 +1,7 @@
 # Uyum ön kontrolü (30.12.2026)
 
 **Karar: GEÇTİ.** Şirket uyum/hukuk onayının yerine geçmez.
+Kullanıcı isteğiyle ay ve gün adları görselden kaldırıldı; açıklamadaki takvim ifadesi buna göre düzeltildi.
 Kontrolden sonra açıklamaya öneri doğrultusunda araştırma cümlesi eklendi, paylaşım cümlesi netleştirildi; görselde yalnızca satır kırılımı ve yasal notun konumu değişti.
 
 - Getiri, fiyat, oran, fon adı veya kodu yok. Alıntılar yatırımcı ağzından ve tırnak içinde.
